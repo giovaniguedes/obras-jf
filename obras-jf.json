@@ -1,0 +1,4322 @@
+{
+ "fonte": {
+  "nome": "Portal da Transparência PJF — Obras Públicas (CSV oficial)",
+  "url": "https://www.pjf.mg.gov.br/transparencia/obras_publicas/",
+  "ultimoMes": "2026-07",
+  "mesesColetados": [
+   "2025-02",
+   "2025-03",
+   "2025-04",
+   "2025-05",
+   "2025-06",
+   "2025-07",
+   "2025-08",
+   "2025-09",
+   "2025-10",
+   "2025-11",
+   "2026-01",
+   "2026-02",
+   "2026-03",
+   "2026-04",
+   "2026-05",
+   "2026-06",
+   "2026-07"
+  ]
+ },
+ "totais": {
+  "obrasNoMesAtual": 42,
+  "obrasNoHistorico": 73,
+  "valorTotal": 415801309.45,
+  "valorPago": 55115804.41,
+  "emAndamento": 32,
+  "concluidas": 5,
+  "naoIniciadas": 5,
+  "paradasDetectadas": 11,
+  "atrasadas": 0,
+  "bairrosIdentificados": 19
+ },
+ "obras": [
+  {
+   "contrato": "01.2026.050",
+   "historico": [
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Elaboração de projetos básicos e executivos de engenharia, bem como execução das obras de Macrodrenagem e Esgotamento Sanitário no bairro de Santa Luzia, Juiz de Fora – MG, com a Implantação do Coletor Tronco Santa Luzia, margem esquerda e direita",
+   "empresa": "CONSÓRCIO MACRODRENAGEM SANTA LUZIA",
+   "cnpj": "66.425.436/0001-30",
+   "valorObra": 161708595.66,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": "2026-05-11",
+   "previsaoConclusao": "2030-04-27",
+   "situacao": "Em andamento",
+   "medicao": 0.0,
+   "mesesSemAndar": 4,
+   "paradaDetectada": true,
+   "atrasada": false,
+   "bairro": "Santa Luzia",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2026.023",
+   "historico": [
+    {
+     "mes": "2026-02",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 0.56,
+     "situacao": "Em andamento",
+     "valorPago": 495451.75
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 0.56,
+     "situacao": "Em andamento",
+     "valorPago": 495451.75
+    }
+   ],
+   "objeto": "Macrodrenagem Bairro Industrial",
+   "empresa": "ETC Empreendimentos e Tecnologia em Construções Ltda",
+   "cnpj": "03.193.191/0001-43",
+   "valorObra": 88164950.52,
+   "valorAditivo": 0.0,
+   "valorPago": 495451.75,
+   "dataInicio": "2026-03-16",
+   "previsaoConclusao": "2028-05-28",
+   "situacao": "Em andamento",
+   "medicao": 0.56,
+   "mesesSemAndar": 2,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": "Industrial",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2025.087",
+   "historico": [
+    {
+     "mes": "2025-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 14.2,
+     "situacao": "Em andamento",
+     "valorPago": 5681026.34
+    },
+    {
+     "mes": "2025-07",
+     "medicao": 23.47,
+     "situacao": "Em andamento",
+     "valorPago": 9388269.65
+    },
+    {
+     "mes": "2025-08",
+     "medicao": 28.61,
+     "situacao": "Em andamento",
+     "valorPago": 11446457.21
+    },
+    {
+     "mes": "2025-09",
+     "medicao": 33.93,
+     "situacao": "Em andamento",
+     "valorPago": 13573759.41
+    },
+    {
+     "mes": "2025-10",
+     "medicao": 37.23,
+     "situacao": "Em andamento",
+     "valorPago": 14894855.75
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 46.24,
+     "situacao": "Em andamento",
+     "valorPago": 18498249.48
+    },
+    {
+     "mes": "2026-01",
+     "medicao": 49.33,
+     "situacao": "Em andamento",
+     "valorPago": 19732849.83
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 51.62,
+     "situacao": "Em andamento",
+     "valorPago": 20652076.75
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 51.62,
+     "situacao": "Em andamento",
+     "valorPago": 20652076.75
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 58.52,
+     "situacao": "Em andamento",
+     "valorPago": 23409368.95
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 65.39,
+     "situacao": "Em andamento",
+     "valorPago": 26159916.75
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 69.97,
+     "situacao": "Concluída",
+     "valorPago": 27992330.65
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 73.31,
+     "situacao": "Concluída",
+     "valorPago": 29329028.24
+    }
+   ],
+   "objeto": "Execução de pavimentação asfáltica em vias urbanas, incluindo usinagem",
+   "empresa": "Empresa Municipal de Pavimentacao e Urbanidades - Empav",
+   "cnpj": "17.783.044/0002-19",
+   "valorObra": 40004350.25,
+   "valorAditivo": 0.0,
+   "valorPago": 29329028.24,
+   "dataInicio": "2025-05-26",
+   "previsaoConclusao": "2026-08-15",
+   "situacao": "Concluída",
+   "medicao": 73.31,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2026.032",
+   "historico": [
+    {
+     "mes": "2026-02",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Elaboração dos projetos básico e executivo de engenharia, bem como a execução da 1ª fase das obras de macrodrenagem e intervenções associadas na bacia do Córrego São Pedro, localizada no bairro Mariano Procópio, no município de Juiz de Fora/MG",
+   "empresa": "Almeida Sapata Engenharia e Construções LTDA",
+   "cnpj": "66.748.955/0001-30",
+   "valorObra": 21026479.09,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": null,
+   "previsaoConclusao": "2027-01-19",
+   "situacao": "Não iniciada",
+   "medicao": 0.0,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "varios"
+  },
+  {
+   "contrato": "01.2026.001",
+   "historico": [
+    {
+     "mes": "2026-01",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Construção do Centro Comunitário pela Vida em Juiz de Fora - CONVIVE",
+   "empresa": "RIBEIRO ALVIM ENGENHARIA LTDA",
+   "cnpj": "18.137.190/0001-59",
+   "valorObra": 14066541.45,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": null,
+   "previsaoConclusao": "2027-07-06",
+   "situacao": "Não iniciada",
+   "medicao": 0.0,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": "Centro",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2024.008/06",
+   "historico": [
+    {
+     "mes": "2026-06",
+     "medicao": 43.18,
+     "situacao": "Em andamento",
+     "valorPago": 5491849.19
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 43.18,
+     "situacao": "Em andamento",
+     "valorPago": 5491849.19
+    }
+   ],
+   "objeto": "Prestação de Serviços de Engenharia para Execução de Remodelação e Extensão de Rede de Drenagem em Diversas Ruas do Município de Juiz de Fora",
+   "empresa": "ENGEDRAIN CONSTRUCOES LTDA.",
+   "cnpj": "05.193.435/0001-13",
+   "valorObra": 12718800.0,
+   "valorAditivo": 0.0,
+   "valorPago": 5491849.19,
+   "dataInicio": "2024-01-17",
+   "previsaoConclusao": "2027-01-16",
+   "situacao": "Em andamento",
+   "medicao": 43.18,
+   "mesesSemAndar": 2,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2025.206",
+   "historico": [
+    {
+     "mes": "2025-11",
+     "medicao": null,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-01",
+     "medicao": null,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "EXECUÇÃO DE CONTENÇÕES DE ENCOSTAS NA SUBÁREA SE07 – AVENIDA ANTÔNIO MIRANDA, VILA IDEAL/SOLIDARIEDADE – P1 E P2",
+   "empresa": "BARRA NOVA ENGENHARIA LTDA",
+   "cnpj": "05.338.129/0001-28",
+   "valorObra": 10127089.28,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": "2026-02-19",
+   "previsaoConclusao": "2027-08-24",
+   "situacao": "Em andamento",
+   "medicao": 0.0,
+   "mesesSemAndar": 6,
+   "paradaDetectada": true,
+   "atrasada": false,
+   "bairro": "Vila Ideal",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2025.194",
+   "historico": [
+    {
+     "mes": "2025-11",
+     "medicao": null,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-01",
+     "medicao": null,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "ELABORAÇÃO DE PROJETOS BÁSICO E EXECUTIVO E EXECUÇÃO DAS OBRAS DE CONSTRUÇÃO DA ESCOLA EM TEMPO INTEGRAL MODELO 5 SALAS NO BAIRRO MARILÂNDIA",
+   "empresa": "LBD Engenharia LTDA",
+   "cnpj": "20.743.945/0001-00",
+   "valorObra": 7629828.39,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": "2025-12-09",
+   "previsaoConclusao": "2027-06-29",
+   "situacao": "Em andamento",
+   "medicao": 0.0,
+   "mesesSemAndar": 6,
+   "paradaDetectada": true,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2026.058",
+   "historico": [
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 14.39,
+     "situacao": "Em andamento",
+     "valorPago": 1021076.23
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 14.39,
+     "situacao": "Em andamento",
+     "valorPago": 1021076.23
+    }
+   ],
+   "objeto": "Construção da Casa da Mulher Brasileira",
+   "empresa": "UNIAO ENGENHARIA LTDA",
+   "cnpj": "13.401.652/0001-80",
+   "valorObra": 7097778.41,
+   "valorAditivo": 0.0,
+   "valorPago": 1021076.23,
+   "dataInicio": "2026-05-11",
+   "previsaoConclusao": "2027-03-28",
+   "situacao": "Em andamento",
+   "medicao": 14.39,
+   "mesesSemAndar": 2,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2025.215",
+   "historico": [
+    {
+     "mes": "2026-02",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "EXECUÇÃO DE CONTENÇÕES DE ENCOSTAS NAS SUBÁREAS C4.1 E C4.4, NO BAIRRO SANTA CECÍLIA",
+   "empresa": "PONTHUAL CONSTRUÇÕES E SANEAMENTO LTDA.",
+   "cnpj": "20.110.458/0001-00",
+   "valorObra": 6187282.33,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": "2026-05-13",
+   "previsaoConclusao": "2027-03-23",
+   "situacao": "Em andamento",
+   "medicao": 0.0,
+   "mesesSemAndar": 6,
+   "paradaDetectada": true,
+   "atrasada": false,
+   "bairro": "Santa Cecília",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2024.146/01",
+   "historico": [
+    {
+     "mes": "2026-06",
+     "medicao": 83.11,
+     "situacao": "Concluída",
+     "valorPago": 3536467.55
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 67.44,
+     "situacao": "Concluída",
+     "valorPago": 3536467.55
+    }
+   ],
+   "objeto": "Prestação de Serviços Especializados e Continuados de Engenharia para as Atividades Referentes a Limpeza Mecanizada e Desassoreamento do Rio Paraibuna, em Diversos Pontos, e dos Cursos Dágua do Município de Juiz De Fora",
+   "empresa": "D & A LOC SERVICE LOCAÇÃO DE MÁQUINAS E TERRAPLENAGEM LTDA.",
+   "cnpj": "08.409.637/0001-48",
+   "valorObra": 4255351.09,
+   "valorAditivo": 988696.75,
+   "valorPago": 3536467.55,
+   "dataInicio": "2025-08-22",
+   "previsaoConclusao": "2026-08-22",
+   "situacao": "Concluída",
+   "medicao": 67.44,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2026.088",
+   "historico": [
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Contratação semi-integrada para execução de obra para Construção da UBS Leste no bairro Centro",
+   "empresa": "CONSTRUTORA MANSUR E TRANSPORTES LTDA",
+   "cnpj": "10.643.995/0001-62",
+   "valorObra": 4160213.59,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": "2026-05-29",
+   "previsaoConclusao": "2027-12-28",
+   "situacao": "Em andamento",
+   "medicao": 0.0,
+   "mesesSemAndar": 3,
+   "paradaDetectada": true,
+   "atrasada": false,
+   "bairro": "Centro",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2026.087",
+   "historico": [
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Contratação semi-integrada para execução de obra para Construção do CAPS Leste no bairro Centro",
+   "empresa": "CONSTRUTORA MANSUR E TRANSPORTES LTDA",
+   "cnpj": "10.643.995/0001-62",
+   "valorObra": 3986921.68,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": "2026-05-29",
+   "previsaoConclusao": "2027-12-28",
+   "situacao": "Em andamento",
+   "medicao": 0.0,
+   "mesesSemAndar": 3,
+   "paradaDetectada": true,
+   "atrasada": false,
+   "bairro": "Centro",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "2025/2026-FINISA2-Contrato0627503-61",
+   "historico": [
+    {
+     "mes": "2026-06",
+     "medicao": 99.99,
+     "situacao": "Em andamento",
+     "valorPago": 3682921.16
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 99.99,
+     "situacao": "Em andamento",
+     "valorPago": 3682921.16
+    }
+   ],
+   "objeto": "Cadastrar os pagamentos efetuados por outras Secretarias utilzando o FINISA",
+   "empresa": "Prefeitura de Juiz de Fora",
+   "cnpj": "18.338.178/0001-02",
+   "valorObra": 3683350.19,
+   "valorAditivo": 0.0,
+   "valorPago": 3682921.16,
+   "dataInicio": "2025-02-01",
+   "previsaoConclusao": "2027-01-01",
+   "situacao": "Em andamento",
+   "medicao": 99.99,
+   "mesesSemAndar": 2,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2024.206",
+   "historico": [
+    {
+     "mes": "2025-06",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-07",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-08",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-09",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-10",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-01",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 8.1,
+     "situacao": "Em andamento",
+     "valorPago": 249676.93
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 8.1,
+     "situacao": "Em andamento",
+     "valorPago": 249676.93
+    }
+   ],
+   "objeto": "Serviços de Pavimentação Asfáltica da Avenida Eugênio do Nascimento",
+   "empresa": "Empresa Municipal de Pavimentacao e Urbanidades - Empav",
+   "cnpj": "17.783.044/0002-19",
+   "valorObra": 3081182.47,
+   "valorAditivo": 0.0,
+   "valorPago": 249676.93,
+   "dataInicio": "2026-06-08",
+   "previsaoConclusao": "2027-11-10",
+   "situacao": "Em andamento",
+   "medicao": 8.1,
+   "mesesSemAndar": 2,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2026.045",
+   "historico": [
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Elaboração dos projetos básico e executivo de engenharia, bem como a execução das obras de contenção de encosta na Rua José Claro Dia, localizada no bairro Dom Bosco",
+   "empresa": "BARRA NOVA ENGENHARIA LTDA",
+   "cnpj": "05.338.129/0001-28",
+   "valorObra": 2861620.18,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": "2026-04-27",
+   "previsaoConclusao": "2027-02-17",
+   "situacao": "Em andamento",
+   "medicao": 0.0,
+   "mesesSemAndar": 4,
+   "paradaDetectada": true,
+   "atrasada": false,
+   "bairro": "Dom Bosco",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2026.113",
+   "historico": [
+    {
+     "mes": "2026-07",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Execução de contenção de encosta na Rua Geraldo Albano Fernandes, Bairro Cidade do Sol, Juiz de Fora/MG",
+   "empresa": "GEOX GEOTECNIA E ENGENHARIA DE OBRAS LTDA.",
+   "cnpj": "04.660.549/0001-63",
+   "valorObra": 2745919.85,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": null,
+   "previsaoConclusao": "2027-09-29",
+   "situacao": "Não iniciada",
+   "medicao": 0.0,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": "Cidade do Sol",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2026.037",
+   "historico": [
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 9.71,
+     "situacao": "Em andamento",
+     "valorPago": 228862.83
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 10.36,
+     "situacao": "Em andamento",
+     "valorPago": 244195.67
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 37.38,
+     "situacao": "Em andamento",
+     "valorPago": 880956.05
+    }
+   ],
+   "objeto": "Execução das obras de canalização do Córrego Santa Cruz, na Avenida Garcia Rodrigues Paes, no Bairro Araújo",
+   "empresa": "ENGEDRAIN CONSTRUCOES LTDA.",
+   "cnpj": "05.193.435/0001-13",
+   "valorObra": 2356783.51,
+   "valorAditivo": 0.0,
+   "valorPago": 880956.05,
+   "dataInicio": "2026-04-14",
+   "previsaoConclusao": "2027-01-01",
+   "situacao": "Em andamento",
+   "medicao": 37.38,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": "Santa Cruz",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2025.114",
+   "historico": [
+    {
+     "mes": "2025-08",
+     "medicao": 9.86,
+     "situacao": "Em andamento",
+     "valorPago": 230330.3
+    },
+    {
+     "mes": "2025-09",
+     "medicao": 31.52,
+     "situacao": "Em andamento",
+     "valorPago": 736486.07
+    },
+    {
+     "mes": "2025-10",
+     "medicao": 42.48,
+     "situacao": "Em andamento",
+     "valorPago": 992739.08
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 55.03,
+     "situacao": "Em andamento",
+     "valorPago": 1285927.79
+    },
+    {
+     "mes": "2026-01",
+     "medicao": 64.91,
+     "situacao": "Em andamento",
+     "valorPago": 1516716.9
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 51.47,
+     "situacao": "Em andamento",
+     "valorPago": 1803613.44
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 51.47,
+     "situacao": "Em andamento",
+     "valorPago": 1803613.44
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 59.86,
+     "situacao": "Em andamento",
+     "valorPago": 2097781.63
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 71.13,
+     "situacao": "Em andamento",
+     "valorPago": 2492723.56
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 80.64,
+     "situacao": "Concluída",
+     "valorPago": 2825929.87
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 96.58,
+     "situacao": "Em andamento",
+     "valorPago": 3384618.64
+    }
+   ],
+   "objeto": "Reurbanização da Avenida JK, Barreira do Triunfo",
+   "empresa": "ZAQUIEU ARQUITETURA E CONSTRUÇÃO LTDA",
+   "cnpj": "09.513.415/0001-33",
+   "valorObra": 2336797.29,
+   "valorAditivo": 1167692.16,
+   "valorPago": 3384618.64,
+   "dataInicio": "2025-07-21",
+   "previsaoConclusao": "2026-09-25",
+   "situacao": "Em andamento",
+   "medicao": 96.58,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2026.074",
+   "historico": [
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 29.5,
+     "situacao": "Em andamento",
+     "valorPago": 688313.23
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 29.5,
+     "situacao": "Em andamento",
+     "valorPago": 688313.23
+    }
+   ],
+   "objeto": "Execução das obras de canalização do córrego Matirumbide na Rua Professor Francisco Faria, Bairro Bonfim",
+   "empresa": "SUDESTE ENGENHARIA E CONSTRUTORA LTDA",
+   "cnpj": "16.914.341/0001-02",
+   "valorObra": 2333578.79,
+   "valorAditivo": 0.0,
+   "valorPago": 688313.23,
+   "dataInicio": "2026-05-13",
+   "previsaoConclusao": "2027-01-08",
+   "situacao": "Em andamento",
+   "medicao": 29.5,
+   "mesesSemAndar": 2,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2026.089",
+   "historico": [
+    {
+     "mes": "2026-06",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Execução de obra para Reforma da UBS do bairro Marumbi",
+   "empresa": "COLUMBIA CONSTRUCOES E EMPREENDIMENTOS LTDA",
+   "cnpj": "65.215.204/0001-95",
+   "valorObra": 2087099.31,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": "2026-07-27",
+   "previsaoConclusao": "2027-07-02",
+   "situacao": "Em andamento",
+   "medicao": 0.0,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": "Marumbi",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2026.040",
+   "historico": [
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 3.85,
+     "situacao": "Em andamento",
+     "valorPago": 76068.12
+    }
+   ],
+   "objeto": "Contratação de empresa especializada para execução das obras de Construção da UBS Parque Independência",
+   "empresa": "COLUMBIA CONSTRUCOES E EMPREENDIMENTOS LTDA",
+   "cnpj": "65.215.204/0001-95",
+   "valorObra": 1974440.31,
+   "valorAditivo": 0.0,
+   "valorPago": 76068.12,
+   "dataInicio": "2026-04-27",
+   "previsaoConclusao": "2028-01-13",
+   "situacao": "Em andamento",
+   "medicao": 3.85,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": "Parque Independência",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2025.193",
+   "historico": [
+    {
+     "mes": "2025-10",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-01",
+     "medicao": 11.06,
+     "situacao": "Em andamento",
+     "valorPago": 114145.96
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 40.89,
+     "situacao": "Em andamento",
+     "valorPago": 421987.02
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 40.89,
+     "situacao": "Em andamento",
+     "valorPago": 421987.02
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 54.73,
+     "situacao": "Em andamento",
+     "valorPago": 564911.45
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 84.27,
+     "situacao": "Em andamento",
+     "valorPago": 869718.15
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 100.0,
+     "situacao": "Em andamento",
+     "valorPago": 1032094.77
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 100.0,
+     "situacao": "Em andamento",
+     "valorPago": 1032094.77
+    }
+   ],
+   "objeto": "Contratação de empresa especializada para Prestação de Serviços de Engenharia para Complementação das Obras de Construção da EMEI Igrejinha",
+   "empresa": "MARTINS CONSTRUÇÃO CIVIL E AMBIENTAL LTDA",
+   "cnpj": "13.540.548/0001-78",
+   "valorObra": 1032094.77,
+   "valorAditivo": 0.0,
+   "valorPago": 1032094.77,
+   "dataInicio": "2025-11-10",
+   "previsaoConclusao": "2026-09-24",
+   "situacao": "Em andamento",
+   "medicao": 100.0,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2025.160",
+   "historico": [
+    {
+     "mes": "2026-06",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 16.67,
+     "situacao": "Em andamento",
+     "valorPago": 157775.24
+    }
+   ],
+   "objeto": "pavimentação asfáltica de trecho da Avenida Brasil e de trecho da Rua Oscar Vidal",
+   "empresa": "Empresa Municipal de Pavimentacao e Urbanidades - Empav",
+   "cnpj": "17.783.044/0002-19",
+   "valorObra": 1019366.35,
+   "valorAditivo": 0.0,
+   "valorPago": 157775.24,
+   "dataInicio": "2026-06-30",
+   "previsaoConclusao": "2026-08-21",
+   "situacao": "Em andamento",
+   "medicao": 16.67,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2025.210",
+   "historico": [
+    {
+     "mes": "2026-01",
+     "medicao": 10.7,
+     "situacao": "Em andamento",
+     "valorPago": 106688.45
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 31.08,
+     "situacao": "Em andamento",
+     "valorPago": 309786.4
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 31.08,
+     "situacao": "Em andamento",
+     "valorPago": 309786.4
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 42.75,
+     "situacao": "Em andamento",
+     "valorPago": 426086.07
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 52.95,
+     "situacao": "Em andamento",
+     "valorPago": 527823.15
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 60.38,
+     "situacao": "Em andamento",
+     "valorPago": 601868.05
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 74.68,
+     "situacao": "Em andamento",
+     "valorPago": 744387.65
+    }
+   ],
+   "objeto": "Construção Quadra com Vestiário e Adequações para AVCB na E.M. Doutor Cássio Vieira Marques",
+   "empresa": "DIONES & RODRIGO CONSTRUTORA LTDA.",
+   "cnpj": "14.749.171/0001-22",
+   "valorObra": 996754.64,
+   "valorAditivo": 0.0,
+   "valorPago": 744387.65,
+   "dataInicio": "2025-12-26",
+   "previsaoConclusao": "2026-12-05",
+   "situacao": "Em andamento",
+   "medicao": 74.68,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2023.121",
+   "historico": [
+    {
+     "mes": "2025-02",
+     "medicao": 56.19,
+     "situacao": "Em andamento",
+     "valorPago": 523807.66
+    },
+    {
+     "mes": "2025-03",
+     "medicao": 56.19,
+     "situacao": "Em andamento",
+     "valorPago": 523807.66
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 56.19,
+     "situacao": "Em andamento",
+     "valorPago": 523807.66
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 56.19,
+     "situacao": "Em andamento",
+     "valorPago": 523807.66
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 56.19,
+     "situacao": "Em andamento",
+     "valorPago": 523807.66
+    },
+    {
+     "mes": "2025-07",
+     "medicao": null,
+     "situacao": "",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-08",
+     "medicao": 56.19,
+     "situacao": "Em andamento",
+     "valorPago": 523807.66
+    },
+    {
+     "mes": "2025-09",
+     "medicao": 56.19,
+     "situacao": "Em andamento",
+     "valorPago": 523807.66
+    },
+    {
+     "mes": "2025-10",
+     "medicao": 56.19,
+     "situacao": "Em andamento",
+     "valorPago": 523807.66
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 56.19,
+     "situacao": "Em andamento",
+     "valorPago": 523807.66
+    },
+    {
+     "mes": "2026-01",
+     "medicao": 56.19,
+     "situacao": "Em andamento",
+     "valorPago": 523807.66
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 56.19,
+     "situacao": "Em andamento",
+     "valorPago": 523807.66
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 56.19,
+     "situacao": "Em andamento",
+     "valorPago": 523807.66
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 56.19,
+     "situacao": "Em andamento",
+     "valorPago": 523807.66
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 56.19,
+     "situacao": "Em andamento",
+     "valorPago": 523807.66
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 82.7,
+     "situacao": "Não iniciada",
+     "valorPago": 770935.35
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 82.7,
+     "situacao": "Em andamento",
+     "valorPago": 770935.35
+    }
+   ],
+   "objeto": "prestação de serviços de engenharia para as obras de serviços complementares de pavimentação em diversas ruas de Juiz de Fora (Japiassu - Cascatinha, Santa Terezinha)",
+   "empresa": "G MARQUES CONSTRUCOES LTDA - ME",
+   "cnpj": "41.500.210/0001-26",
+   "valorObra": 932157.45,
+   "valorAditivo": 0.0,
+   "valorPago": 770935.35,
+   "dataInicio": "2026-07-14",
+   "previsaoConclusao": "2027-04-20",
+   "situacao": "Em andamento",
+   "medicao": 82.7,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "varios"
+  },
+  {
+   "contrato": "01.2026.057",
+   "historico": [
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Revitalização de praça esportiva, no município de Juiz de Fora/MG (Praça do Grama)",
+   "empresa": "MARTINS CONSTRUÇÃO CIVIL E AMBIENTAL LTDA",
+   "cnpj": "13.540.548/0001-78",
+   "valorObra": 931350.24,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": null,
+   "previsaoConclusao": "2027-01-28",
+   "situacao": "Não iniciada",
+   "medicao": 0.0,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": "Grama",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2026.064",
+   "historico": [
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Serviços de engenharia para construção de contenção da encosta situada na rua Stelina de Jesus, bairro Linhares, Juiz de Fora – MG",
+   "empresa": "GEOX GEOTECNIA E ENGENHARIA DE OBRAS LTDA.",
+   "cnpj": "04.660.549/0001-63",
+   "valorObra": 878584.47,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": "2026-05-08",
+   "previsaoConclusao": "2027-01-29",
+   "situacao": "Em andamento",
+   "medicao": 0.0,
+   "mesesSemAndar": 3,
+   "paradaDetectada": true,
+   "atrasada": false,
+   "bairro": "Linhares",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2026.063",
+   "historico": [
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Serviços de engenharia para contenção da encosta situada na rua Augusto Vicente Vieira, bairro São Tarcísio, Juiz de Fora - MG",
+   "empresa": "GEOX GEOTECNIA E ENGENHARIA DE OBRAS LTDA.",
+   "cnpj": "04.660.549/0001-63",
+   "valorObra": 812594.73,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": "2026-05-08",
+   "previsaoConclusao": "2027-01-29",
+   "situacao": "Em andamento",
+   "medicao": 0.0,
+   "mesesSemAndar": 3,
+   "paradaDetectada": true,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2025.166",
+   "historico": [
+    {
+     "mes": "2025-11",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-01",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 3.26,
+     "situacao": "Em andamento",
+     "valorPago": 22193.52
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 3.26,
+     "situacao": "Em andamento",
+     "valorPago": 22193.52
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 83.96,
+     "situacao": "Em andamento",
+     "valorPago": 703500.06
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 83.96,
+     "situacao": "Em andamento",
+     "valorPago": 703500.06
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 86.95,
+     "situacao": "Concluída",
+     "valorPago": 728583.76
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 99.99,
+     "situacao": "Concluída",
+     "valorPago": 837780.49
+    }
+   ],
+   "objeto": "ELABORAÇÃO DE PROJETO EXECUTIVO E EXECUÇÃO DAS OBRAS DE CONSTRUÇÃO DE CONTENÇÃO DE ENCOSTA NA RUA FRANCISCO ALTOMAR, BAIRRO IPIRANGA",
+   "empresa": "TERRASAFE ENGENHARIA LTDA",
+   "cnpj": "54.906.897/0001-46",
+   "valorObra": 681307.79,
+   "valorAditivo": 156578.35,
+   "valorPago": 837780.49,
+   "dataInicio": "2025-09-18",
+   "previsaoConclusao": "2026-08-27",
+   "situacao": "Concluída",
+   "medicao": 99.99,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": "Ipiranga",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2025.018",
+   "historico": [
+    {
+     "mes": "2025-03",
+     "medicao": 0.0,
+     "situacao": "Não inciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-07",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-08",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-09",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-10",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-01",
+     "medicao": 10.47,
+     "situacao": "Em andamento",
+     "valorPago": 80666.57
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 47.93,
+     "situacao": "Em andamento",
+     "valorPago": 369338.25
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 47.93,
+     "situacao": "Em andamento",
+     "valorPago": 369338.25
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 61.34,
+     "situacao": "Em andamento",
+     "valorPago": 472692.27
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 92.87,
+     "situacao": "Em andamento",
+     "valorPago": 498993.98
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 99.62,
+     "situacao": "Concluída",
+     "valorPago": 767668.49
+    }
+   ],
+   "objeto": "Serviços de engenharia para contenção da encosta situada na rua Alberto Agapito no bairro Jardim de Alá, Juiz de Fora - MG",
+   "empresa": "GML ENGENHARIA LTDA",
+   "cnpj": "35.793.134/0001-91",
+   "valorObra": 537327.0,
+   "valorAditivo": 233236.39,
+   "valorPago": 767668.49,
+   "dataInicio": "2025-09-15",
+   "previsaoConclusao": "2026-11-14",
+   "situacao": "Concluída",
+   "medicao": 99.62,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2023.171/02",
+   "historico": [
+    {
+     "mes": "2026-06",
+     "medicao": 37.75,
+     "situacao": "Concluída",
+     "valorPago": 164127.61
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 39.74,
+     "situacao": "Concluída",
+     "valorPago": 172782.13
+    }
+   ],
+   "objeto": "Credenciamento de empresas habilitadas a receber para destinação final os Resíduos classe II B - classificados como Inertes",
+   "empresa": "ATERRO DO GRAMA SERVIÇOS DE ENGENHARIA SPE LTDA.",
+   "cnpj": "22.194.425/0001-11",
+   "valorObra": 434827.91,
+   "valorAditivo": 0.0,
+   "valorPago": 172782.13,
+   "dataInicio": "2025-08-16",
+   "previsaoConclusao": "2026-08-15",
+   "situacao": "Concluída",
+   "medicao": 39.74,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2026.047",
+   "historico": [
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Elaboração dos projetos básico e executivo de engenharia, bem como a execução das obras de contenção de encosta na Rua Eunice Weaver, no bairro Carlos Chagas",
+   "empresa": "BARRA NOVA ENGENHARIA LTDA",
+   "cnpj": "05.338.129/0001-28",
+   "valorObra": 416701.95,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": "2026-04-27",
+   "previsaoConclusao": "2027-02-17",
+   "situacao": "Em andamento",
+   "medicao": 0.0,
+   "mesesSemAndar": 4,
+   "paradaDetectada": true,
+   "atrasada": false,
+   "bairro": "Carlos Chagas",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2026.041",
+   "historico": [
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 57.84,
+     "situacao": "Em andamento",
+     "valorPago": 239922.32
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 57.84,
+     "situacao": "Em andamento",
+     "valorPago": 239922.32
+    }
+   ],
+   "objeto": "Contratação de empresa especializada para execução de obra para Reforma da UBS do bairro Nova Era",
+   "empresa": "COLUMBIA CONSTRUCOES E EMPREENDIMENTOS LTDA",
+   "cnpj": "65.215.204/0001-95",
+   "valorObra": 414837.73,
+   "valorAditivo": 0.0,
+   "valorPago": 239922.32,
+   "dataInicio": "2026-04-22",
+   "previsaoConclusao": "2026-11-13",
+   "situacao": "Em andamento",
+   "medicao": 57.84,
+   "mesesSemAndar": 2,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": "Nova Era",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2025.019",
+   "historico": [
+    {
+     "mes": "2025-03",
+     "medicao": 0.0,
+     "situacao": "Não inciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-07",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-08",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-09",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-10",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-01",
+     "medicao": 14.25,
+     "situacao": "Em andamento",
+     "valorPago": 84179.39
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 34.31,
+     "situacao": "Em andamento",
+     "valorPago": 202658.33
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 34.31,
+     "situacao": "Em andamento",
+     "valorPago": 202658.33
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 36.78,
+     "situacao": "Em andamento",
+     "valorPago": 217258.86
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 57.4,
+     "situacao": "Em andamento",
+     "valorPago": 237756.52
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 61.31,
+     "situacao": "Em andamento",
+     "valorPago": 362187.46
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 77.6,
+     "situacao": "Em andamento",
+     "valorPago": 458432.06
+    }
+   ],
+   "objeto": "Serviços de engenharia para contenção da encosta situada na rua João Abreu Filho – Ponte Preta, Juiz de Fora - MG",
+   "empresa": "GML ENGENHARIA LTDA",
+   "cnpj": "35.793.134/0001-91",
+   "valorObra": 414226.34,
+   "valorAditivo": 176500.22,
+   "valorPago": 458432.06,
+   "dataInicio": "2025-09-15",
+   "previsaoConclusao": "2026-11-14",
+   "situacao": "Em andamento",
+   "medicao": 77.6,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2026.111",
+   "historico": [
+    {
+     "mes": "2026-07",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Contratação de empresa especializada na execução de Serviços Complementares na rua Dr. Romualdo - bairro São Mateus, Rua Barão de São Marcelino - bairro Alto dos Passos e Rua Paula Lima - bairro Centro,",
+   "empresa": "AMTEK LTDA",
+   "cnpj": "54.371.741/0001-08",
+   "valorObra": 365327.59,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": null,
+   "previsaoConclusao": "2027-12-24",
+   "situacao": "Não iniciada",
+   "medicao": 0.0,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "varios"
+  },
+  {
+   "contrato": "01.2025.016",
+   "historico": [
+    {
+     "mes": "2025-03",
+     "medicao": 0.0,
+     "situacao": "Não inciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-07",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-08",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-09",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-10",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-01",
+     "medicao": 21.53,
+     "situacao": "Em andamento",
+     "valorPago": 84641.61
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 35.65,
+     "situacao": "Em andamento",
+     "valorPago": 140136.62
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 35.65,
+     "situacao": "Em andamento",
+     "valorPago": 140136.62
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 37.65,
+     "situacao": "Em andamento",
+     "valorPago": 147998.75
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 37.65,
+     "situacao": "Em andamento",
+     "valorPago": 147998.75
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 78.57,
+     "situacao": "Em andamento",
+     "valorPago": 308891.77
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 83.38,
+     "situacao": "Em andamento",
+     "valorPago": 327796.14
+    }
+   ],
+   "objeto": "Serviços de engenharia para contenção da encosta situada rua Francisco Rodrigues Silva, bairro Santo Antônio, Juiz de Fora - MG",
+   "empresa": "GML ENGENHARIA LTDA",
+   "cnpj": "35.793.134/0001-91",
+   "valorObra": 254314.53,
+   "valorAditivo": 138821.34,
+   "valorPago": 327796.14,
+   "dataInicio": "2025-09-15",
+   "previsaoConclusao": "2026-10-14",
+   "situacao": "Em andamento",
+   "medicao": 83.38,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2026.046",
+   "historico": [
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Elaboração dos projetos básico e executivo de engenharia, bem como a execução das obras de contenção de encosta na rua Ouro Fino, no bairro Bonfim",
+   "empresa": "BARRA NOVA ENGENHARIA LTDA",
+   "cnpj": "05.338.129/0001-28",
+   "valorObra": 242326.33,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": "2026-04-27",
+   "previsaoConclusao": "2027-02-17",
+   "situacao": "Em andamento",
+   "medicao": 0.0,
+   "mesesSemAndar": 4,
+   "paradaDetectada": true,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2026.053",
+   "historico": [
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 72.82,
+     "situacao": "Em andamento",
+     "valorPago": 168001.49
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 73.17,
+     "situacao": "Em andamento",
+     "valorPago": 168816.83
+    }
+   ],
+   "objeto": "Contratação de empresa especializada para prestação de serviços de Pavimentação Asfáltica rua Simão Gabriel Sffeir, Borboleta. SO",
+   "empresa": "Empresa Municipal de Pavimentacao e Urbanidades - Empav",
+   "cnpj": "17.783.044/0002-19",
+   "valorObra": 230716.11,
+   "valorAditivo": 0.0,
+   "valorPago": 168816.83,
+   "dataInicio": "2026-06-17",
+   "previsaoConclusao": "2027-06-23",
+   "situacao": "Em andamento",
+   "medicao": 73.17,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": "Borboleta",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2025.161",
+   "historico": [
+    {
+     "mes": "2025-08",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-09",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-10",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-11",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-01",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-02",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-03",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 97.33,
+     "situacao": "Em andamento",
+     "valorPago": 213737.09
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 99.11,
+     "situacao": "Em andamento",
+     "valorPago": 217642.42
+    }
+   ],
+   "objeto": "PAVIMENTAÇÃO ASFÁLTICA NA RUA BARÃO DE SÃO MARCELINO",
+   "empresa": "Empresa Municipal de Pavimentacao e Urbanidades - Empav",
+   "cnpj": "17.783.044/0002-19",
+   "valorObra": 219595.38,
+   "valorAditivo": 0.0,
+   "valorPago": 217642.42,
+   "dataInicio": "2026-06-23",
+   "previsaoConclusao": "2026-11-21",
+   "situacao": "Em andamento",
+   "medicao": 99.11,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2025.151",
+   "historico": [
+    {
+     "mes": "2025-08",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-09",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-10",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-11",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-01",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-02",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-03",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 96.9,
+     "situacao": "Em andamento",
+     "valorPago": 192736.54
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 99.58,
+     "situacao": "Em andamento",
+     "valorPago": 198069.18
+    }
+   ],
+   "objeto": "PAVIMENTAÇÃO ASFÁLTICA NA RUA PAULA LIMA",
+   "empresa": "Empresa Municipal de Pavimentacao e Urbanidades - Empav",
+   "cnpj": "17.783.044/0002-19",
+   "valorObra": 198902.48,
+   "valorAditivo": 0.0,
+   "valorPago": 198069.18,
+   "dataInicio": "2026-01-19",
+   "previsaoConclusao": "2026-11-13",
+   "situacao": "Em andamento",
+   "medicao": 99.58,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": "Paula Lima",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2025.162",
+   "historico": [
+    {
+     "mes": "2025-08",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-09",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-10",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-11",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-01",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-02",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-03",
+     "medicao": null,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 94.87,
+     "situacao": "Em andamento",
+     "valorPago": 183144.61
+    },
+    {
+     "mes": "2026-07",
+     "medicao": 95.98,
+     "situacao": "Em andamento",
+     "valorPago": 185274.25
+    }
+   ],
+   "objeto": "PAVIMENTAÇÃO ASFÁLTICA NA RUA DOUTOR ROMUALDO,",
+   "empresa": "Empresa Municipal de Pavimentacao e Urbanidades - Empav",
+   "cnpj": "17.783.044/0002-19",
+   "valorObra": 193042.02,
+   "valorAditivo": 0.0,
+   "valorPago": 185274.25,
+   "dataInicio": "2026-06-12",
+   "previsaoConclusao": "2026-11-21",
+   "situacao": "Em andamento",
+   "medicao": 95.98,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  }
+ ],
+ "historicoCompleto": [
+  {
+   "contrato": "-",
+   "historico": [
+    {
+     "mes": "2025-05",
+     "medicao": null,
+     "situacao": "",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Serviços complementares de pavimentação em vias do município",
+   "empresa": "",
+   "cnpj": "-",
+   "valorObra": 0.0,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": "2023-12-22",
+   "previsaoConclusao": "-",
+   "situacao": "",
+   "medicao": null,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": true,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2023.010",
+   "historico": [
+    {
+     "mes": "2025-02",
+     "medicao": 91.0,
+     "situacao": "Em andamento",
+     "valorPago": 290591.98
+    },
+    {
+     "mes": "2025-03",
+     "medicao": 90.81,
+     "situacao": "Em andamento",
+     "valorPago": 290591.98
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 85.69,
+     "situacao": "Em andamento",
+     "valorPago": 317735.2
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 85.69,
+     "situacao": "Em andamento",
+     "valorPago": 317735.2
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 99.39,
+     "situacao": "Encerrada",
+     "valorPago": 368526.22
+    }
+   ],
+   "objeto": "Modernização de Quadra Esportiva no Município de Juiz de Fora - Praça Francisco Bellei (bairro Jardim do Sol)",
+   "empresa": "VIAPLAN - Engenharia e Empreendimentos Ltda",
+   "cnpj": "08.088.851/0001-40",
+   "valorObra": 319990.17,
+   "valorAditivo": 50791.02,
+   "valorPago": 368526.22,
+   "dataInicio": "2023-01-23",
+   "previsaoConclusao": "2025-06-24",
+   "situacao": "Encerrada",
+   "medicao": 99.39,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": true,
+   "bairro": "Jardim do Sol",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2023.160",
+   "historico": [
+    {
+     "mes": "2025-02",
+     "medicao": 95.24,
+     "situacao": "Em andamento",
+     "valorPago": 14217165.43
+    },
+    {
+     "mes": "2025-03",
+     "medicao": 97.46,
+     "situacao": "Em andamento",
+     "valorPago": 14549150.35
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 99.03,
+     "situacao": "Em andamento",
+     "valorPago": 14783353.36
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 97.43,
+     "situacao": "Encerrada",
+     "valorPago": 14989689.01
+    }
+   ],
+   "objeto": "Drenagem da Rua Cesário Alvim",
+   "empresa": "Black Engenharia Ltda",
+   "cnpj": "40.669.672/0001-09",
+   "valorObra": 12096233.8,
+   "valorAditivo": 3289608.99,
+   "valorPago": 14989689.01,
+   "dataInicio": "2023-08-01",
+   "previsaoConclusao": "2025-08-01",
+   "situacao": "Encerrada",
+   "medicao": 97.43,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": true,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2023.162",
+   "historico": [
+    {
+     "mes": "2025-02",
+     "medicao": 88.94,
+     "situacao": "Em andamento",
+     "valorPago": 13167585.57
+    },
+    {
+     "mes": "2025-03",
+     "medicao": 88.94,
+     "situacao": "Em andamento",
+     "valorPago": 13167585.57
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 88.94,
+     "situacao": "Em andamento",
+     "valorPago": 13167585.57
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 96.7,
+     "situacao": "Em andamento",
+     "valorPago": 14316557.76
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 100.0,
+     "situacao": "Encerrada",
+     "valorPago": 14805034.46
+    }
+   ],
+   "objeto": "Reforma do Mercado Municipal",
+   "empresa": "Ribeiro Alvim Eng. Ltda",
+   "cnpj": "18.137.190/0001-59",
+   "valorObra": 10633879.45,
+   "valorAditivo": 4171182.01,
+   "valorPago": 14805034.46,
+   "dataInicio": "2023-08-03",
+   "previsaoConclusao": "2025-08-02",
+   "situacao": "Encerrada",
+   "medicao": 100.0,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2023.220",
+   "historico": [
+    {
+     "mes": "2025-02",
+     "medicao": 73.39,
+     "situacao": "Em andamento",
+     "valorPago": 2548133.21
+    },
+    {
+     "mes": "2025-03",
+     "medicao": 76.89,
+     "situacao": "Em andamento",
+     "valorPago": 2669587.81
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 76.89,
+     "situacao": "Em andamento",
+     "valorPago": 2669587.81
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 78.83,
+     "situacao": "Em andamento",
+     "valorPago": 2737033.84
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 68.75,
+     "situacao": "Em andamento",
+     "valorPago": 2387083.79
+    },
+    {
+     "mes": "2025-07",
+     "medicao": 68.75,
+     "situacao": "Em andamento",
+     "valorPago": 2387083.79
+    },
+    {
+     "mes": "2025-08",
+     "medicao": 72.94,
+     "situacao": "Paralisada",
+     "valorPago": 2532323.2
+    }
+   ],
+   "objeto": "Construção da UBS Manoel Honório",
+   "empresa": "G. Marques Construções Ltda.",
+   "cnpj": "41.500.210/0001-26",
+   "valorObra": 3052396.77,
+   "valorAditivo": 419579.36,
+   "valorPago": 2532323.2,
+   "dataInicio": "2023-10-03",
+   "previsaoConclusao": "2025-10-02",
+   "situacao": "Paralisada",
+   "medicao": 72.94,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": true,
+   "bairro": "Manoel Honório",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2023.241",
+   "historico": [
+    {
+     "mes": "2025-03",
+     "medicao": 31.0,
+     "situacao": "Em andamento",
+     "valorPago": 660415.75
+    }
+   ],
+   "objeto": "Reforma da Praça do Riachuelo",
+   "empresa": "MARTINS CONSTRUÇÃO CIVIL E AMBIENTAL LTDA",
+   "cnpj": "13.540.548/0001-76",
+   "valorObra": 1442568.94,
+   "valorAditivo": 720858.24,
+   "valorPago": 660415.75,
+   "dataInicio": "2023-11-09",
+   "previsaoConclusao": "2025-08-08",
+   "situacao": "Em andamento",
+   "medicao": 31.0,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": true,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2024.002",
+   "historico": [
+    {
+     "mes": "2025-02",
+     "medicao": 48.44,
+     "situacao": "Em andamento",
+     "valorPago": 34243.81
+    },
+    {
+     "mes": "2025-03",
+     "medicao": 48.44,
+     "situacao": "Em andamento",
+     "valorPago": 34243.81
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 65.6,
+     "situacao": "Em andamento",
+     "valorPago": 34243.81
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 65.6,
+     "situacao": "Em andamento",
+     "valorPago": 34243.81
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 98.52,
+     "situacao": "Encerrada",
+     "valorPago": 522481.93
+    }
+   ],
+   "objeto": "Reforma de Praças no Município de Juiz de Fora/ MG - Praças do Carlos Chagas e de Benfica",
+   "empresa": "MARTINS CONSTRUÇÃO CIVIL E AMBIENTAL LTDA",
+   "cnpj": "13.540.548/0001-78",
+   "valorObra": 355709.9,
+   "valorAditivo": 174608.98,
+   "valorPago": 522481.93,
+   "dataInicio": "2024-01-03",
+   "previsaoConclusao": "2025-07-31",
+   "situacao": "Encerrada",
+   "medicao": 98.52,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": true,
+   "bairro": null,
+   "abrangencia": "varios"
+  },
+  {
+   "contrato": "01.2024.008",
+   "historico": [
+    {
+     "mes": "2025-02",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-03",
+     "medicao": 4.48,
+     "situacao": "Em andamento",
+     "valorPago": 554564.12
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 6.73,
+     "situacao": "Em andamento",
+     "valorPago": 833660.23
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 19.14,
+     "situacao": "Em andamento",
+     "valorPago": 2428546.01
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 29.63,
+     "situacao": "Em andamento",
+     "valorPago": 3555489.49
+    },
+    {
+     "mes": "2025-07",
+     "medicao": 37.96,
+     "situacao": "Em andamento",
+     "valorPago": 4555673.81
+    },
+    {
+     "mes": "2025-08",
+     "medicao": 53.34,
+     "situacao": "Em andamento",
+     "valorPago": 6400270.29
+    },
+    {
+     "mes": "2025-09",
+     "medicao": 67.86,
+     "situacao": "Em andamento",
+     "valorPago": 8143494.68
+    },
+    {
+     "mes": "2025-10",
+     "medicao": 81.16,
+     "situacao": "Em andamento",
+     "valorPago": 9739516.27
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 77.13,
+     "situacao": "Em andamento",
+     "valorPago": 11342019.7
+    },
+    {
+     "mes": "2026-01",
+     "medicao": 97.68,
+     "situacao": "Em andamento",
+     "valorPago": 14363952.93
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 6.74,
+     "situacao": "Em andamento",
+     "valorPago": 808710.28
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 6.74,
+     "situacao": "Em andamento",
+     "valorPago": 808710.28
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 26.73,
+     "situacao": "Em andamento",
+     "valorPago": 3399131.64
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 33.35,
+     "situacao": "Em andamento",
+     "valorPago": 4242416.59
+    }
+   ],
+   "objeto": "Remodelação e Extensão de Rede de Drenagem (contínuo)",
+   "empresa": "ENGEDRAIN CONSTRUÇÕES LTDA.",
+   "cnpj": "05.193.435/0001-13",
+   "valorObra": 12718800.0,
+   "valorAditivo": 0.0,
+   "valorPago": 4242416.59,
+   "dataInicio": "2026-01-17",
+   "previsaoConclusao": "2027-01-16",
+   "situacao": "Em andamento",
+   "medicao": 33.35,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2024.050",
+   "historico": [
+    {
+     "mes": "2025-02",
+     "medicao": 86.0,
+     "situacao": "Em andamento",
+     "valorPago": 913388.74
+    },
+    {
+     "mes": "2025-03",
+     "medicao": 88.0,
+     "situacao": "Em andamento",
+     "valorPago": 942633.93
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 95.16,
+     "situacao": "Em andamento",
+     "valorPago": 1179382.38
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 95.16,
+     "situacao": "Em andamento",
+     "valorPago": 1179382.38
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 99.1,
+     "situacao": "Encerrada",
+     "valorPago": 1228197.49
+    }
+   ],
+   "objeto": "Reforma da UBS Linhares",
+   "empresa": "G. Marques Construções Ltda.",
+   "cnpj": "41.500.210/0001-26",
+   "valorObra": 883195.55,
+   "valorAditivo": 356130.33,
+   "valorPago": 1228197.49,
+   "dataInicio": "2024-04-19",
+   "previsaoConclusao": "2025-07-01",
+   "situacao": "Encerrada",
+   "medicao": 99.1,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": true,
+   "bairro": "Linhares",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2024.071",
+   "historico": [
+    {
+     "mes": "2025-02",
+     "medicao": 40.26,
+     "situacao": "Em andamento",
+     "valorPago": 258366.52
+    },
+    {
+     "mes": "2025-03",
+     "medicao": 40.26,
+     "situacao": "Em andamento",
+     "valorPago": 258366.52
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 40.26,
+     "situacao": "Em andamento",
+     "valorPago": 258366.52
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 32.52,
+     "situacao": "Em andamento",
+     "valorPago": 258366.52
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 100.0,
+     "situacao": "Encerrada",
+     "valorPago": 794417.03
+    }
+   ],
+   "objeto": "Reforma da UBS São Pedro",
+   "empresa": "MARTINS CONSTRUÇÃO CIVIL E AMBIENTAL LTDA",
+   "cnpj": "13.540.548/0001-78",
+   "valorObra": 641635.81,
+   "valorAditivo": 152781.22,
+   "valorPago": 794417.03,
+   "dataInicio": "2024-06-07",
+   "previsaoConclusao": "2025-08-14",
+   "situacao": "Encerrada",
+   "medicao": 100.0,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": "São Pedro",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2024.076",
+   "historico": [
+    {
+     "mes": "2025-02",
+     "medicao": 56.65,
+     "situacao": "Em andamento",
+     "valorPago": 302397.65
+    },
+    {
+     "mes": "2025-03",
+     "medicao": 58.26,
+     "situacao": "Em andamento",
+     "valorPago": 311041.94
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 63.5,
+     "situacao": "Em andamento",
+     "valorPago": 338965.45
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 64.92,
+     "situacao": "Em andamento",
+     "valorPago": 364075.64
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 73.91,
+     "situacao": "Em andamento",
+     "valorPago": 409422.55
+    }
+   ],
+   "objeto": "Reforma da UBS Milho Branco",
+   "empresa": "G. Marques Construções Ltda.",
+   "cnpj": "41.500.210/0001-26",
+   "valorObra": 522045.35,
+   "valorAditivo": 38761.35,
+   "valorPago": 409422.55,
+   "dataInicio": "2024-06-07",
+   "previsaoConclusao": "2025-08-15",
+   "situacao": "Em andamento",
+   "medicao": 73.91,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": true,
+   "bairro": "Milho Branco",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2024.085",
+   "historico": [
+    {
+     "mes": "2025-02",
+     "medicao": null,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-03",
+     "medicao": 92.98,
+     "situacao": "Em andamento",
+     "valorPago": 276245.68
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 100.0,
+     "situacao": "Encerrado",
+     "valorPago": 297117.07
+    }
+   ],
+   "objeto": "Obras de Reforma dos Viveiros dos Cisnes e Depósito do Museu Mariano Procópio",
+   "empresa": "G MARQUES CONSTRUÇÕES LTDA",
+   "cnpj": "41.500.210/0001-26",
+   "valorObra": 261090.53,
+   "valorAditivo": 36026.54,
+   "valorPago": 297117.07,
+   "dataInicio": "2024-05-22",
+   "previsaoConclusao": "2025-04-28",
+   "situacao": "Encerrado",
+   "medicao": 100.0,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": "Mariano Procópio",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2024.112",
+   "historico": [
+    {
+     "mes": "2025-02",
+     "medicao": 68.63,
+     "situacao": "Em andamento",
+     "valorPago": 263956.2
+    },
+    {
+     "mes": "2025-03",
+     "medicao": 68.63,
+     "situacao": "Em andamento",
+     "valorPago": 263956.2
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 73.81,
+     "situacao": "Em andamento",
+     "valorPago": 283853.86
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 72.66,
+     "situacao": "Em andamento",
+     "valorPago": 300266.6
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 83.95,
+     "situacao": "Em andamento",
+     "valorPago": 346952.33
+    }
+   ],
+   "objeto": "Construção do prédio de apoio aos funcionários do Museu Mariano Procópio",
+   "empresa": "G. Marques Construções Ltda.",
+   "cnpj": "41.500.210/0001-26",
+   "valorObra": 384568.74,
+   "valorAditivo": 28707.85,
+   "valorPago": 346952.33,
+   "dataInicio": "2024-06-26",
+   "previsaoConclusao": "2025-08-26",
+   "situacao": "Em andamento",
+   "medicao": 83.95,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": true,
+   "bairro": "Mariano Procópio",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2024.173",
+   "historico": [
+    {
+     "mes": "2025-02",
+     "medicao": 7.86,
+     "situacao": "Em andamento",
+     "valorPago": 654970.78
+    },
+    {
+     "mes": "2025-03",
+     "medicao": 28.36,
+     "situacao": "Em andamento",
+     "valorPago": 2363507.34
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 58.68,
+     "situacao": "Em andamento",
+     "valorPago": 4890686.32
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 84.81,
+     "situacao": "Encerrada",
+     "valorPago": 7069276.88
+    }
+   ],
+   "objeto": "Pavimentação asfáltica em vias do Município",
+   "empresa": "EMPAV",
+   "cnpj": "17.783.044/0002-19",
+   "valorObra": 8334974.05,
+   "valorAditivo": 0.0,
+   "valorPago": 7069276.88,
+   "dataInicio": "2024-10-07",
+   "previsaoConclusao": "2025-07-06",
+   "situacao": "Encerrada",
+   "medicao": 84.81,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": true,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2025.015",
+   "historico": [
+    {
+     "mes": "2025-03",
+     "medicao": 0.0,
+     "situacao": "Não inciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-07",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-08",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-09",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-10",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-01",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Contenção da Encosta - Rua Stelina de Jesus",
+   "empresa": "GML ENGENHARIA LTDA.",
+   "cnpj": "35.793.134/0001-91",
+   "valorObra": 878680.1,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": "2025-09-15",
+   "previsaoConclusao": "2026-06-14",
+   "situacao": "Em andamento",
+   "medicao": 0.0,
+   "mesesSemAndar": 4,
+   "paradaDetectada": true,
+   "atrasada": true,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2025.017",
+   "historico": [
+    {
+     "mes": "2025-03",
+     "medicao": 0.0,
+     "situacao": "Não inciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-07",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-08",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-09",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-10",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-01",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Contenção da Encosta - Rua Augusto Vicente Vieira",
+   "empresa": "GML ENGENHARIA LTDA.",
+   "cnpj": "35.793.134/0001-91",
+   "valorObra": 812684.04,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": "2025-09-15",
+   "previsaoConclusao": "2026-06-14",
+   "situacao": "Em andamento",
+   "medicao": 0.0,
+   "mesesSemAndar": 4,
+   "paradaDetectada": true,
+   "atrasada": true,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2025.020",
+   "historico": [
+    {
+     "mes": "2025-03",
+     "medicao": 0.0,
+     "situacao": "Não inciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-07",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-08",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-09",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-10",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-01",
+     "medicao": 44.71,
+     "situacao": "Em andamento",
+     "valorPago": 301749.69
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 70.69,
+     "situacao": "Paralisada",
+     "valorPago": 477113.78
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 70.69,
+     "situacao": "Paralisada",
+     "valorPago": 477113.78
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 70.69,
+     "situacao": "Paralisada",
+     "valorPago": 477113.78
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 70.69,
+     "situacao": "Paralisada",
+     "valorPago": 477113.78
+    },
+    {
+     "mes": "2026-06",
+     "medicao": 70.69,
+     "situacao": "Concluída",
+     "valorPago": 477113.78
+    }
+   ],
+   "objeto": "Serviços de engenharia para construção de contenção da encosta situada na rua João Luzia no bairro Linhares, Juiz de Fora – MG",
+   "empresa": "GEOX GEOTECNIA E ENGENHARIA DE OBRAS LTDA.",
+   "cnpj": "04.660.549/0001-63",
+   "valorObra": 674936.36,
+   "valorAditivo": 0.0,
+   "valorPago": 477113.78,
+   "dataInicio": "2025-09-15",
+   "previsaoConclusao": "2026-06-14",
+   "situacao": "Concluída",
+   "medicao": 70.69,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": "Linhares",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2025.021",
+   "historico": [
+    {
+     "mes": "2025-04",
+     "medicao": 1.44,
+     "situacao": "Em andamento",
+     "valorPago": 30792.19
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 6.15,
+     "situacao": "Em andamento",
+     "valorPago": 131952.95
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 18.42,
+     "situacao": "Em andamento",
+     "valorPago": 395105.31
+    },
+    {
+     "mes": "2025-07",
+     "medicao": 34.63,
+     "situacao": "Em andamento",
+     "valorPago": 742818.17
+    },
+    {
+     "mes": "2025-08",
+     "medicao": 68.16,
+     "situacao": "Em andamento",
+     "valorPago": 1461801.06
+    },
+    {
+     "mes": "2025-09",
+     "medicao": 83.26,
+     "situacao": "Em andamento",
+     "valorPago": 1785829.45
+    },
+    {
+     "mes": "2025-10",
+     "medicao": 91.3,
+     "situacao": "Em andamento",
+     "valorPago": 1958094.44
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 97.51,
+     "situacao": "Em andamento",
+     "valorPago": 2345410.01
+    }
+   ],
+   "objeto": "Contenção encosta Grajaú",
+   "empresa": "GEOX GEOTECNIA E ENGENHARIA DE OBRAS LTDA.",
+   "cnpj": "04.660.549/0001-63",
+   "valorObra": 2144778.31,
+   "valorAditivo": 260575.68,
+   "valorPago": 2345410.01,
+   "dataInicio": "2025-02-14",
+   "previsaoConclusao": "2026-02-12",
+   "situacao": "Em andamento",
+   "medicao": 97.51,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": true,
+   "bairro": "Grajaú",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2025.027",
+   "historico": [
+    {
+     "mes": "2025-02",
+     "medicao": 68.83,
+     "situacao": "Paralisada",
+     "valorPago": 946522.9
+    },
+    {
+     "mes": "2025-03",
+     "medicao": 68.83,
+     "situacao": "Paralisada",
+     "valorPago": 946522.9
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 68.83,
+     "situacao": "Paralisada",
+     "valorPago": 946522.9
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 12.84,
+     "situacao": "Em andamento",
+     "valorPago": 113811.13
+    },
+    {
+     "mes": "2025-07",
+     "medicao": 12.84,
+     "situacao": "Em andamento",
+     "valorPago": 113811.13
+    },
+    {
+     "mes": "2025-08",
+     "medicao": 15.24,
+     "situacao": "Paralisada",
+     "valorPago": 135116.58
+    },
+    {
+     "mes": "2025-09",
+     "medicao": 15.24,
+     "situacao": "Paralisada",
+     "valorPago": 135116.58
+    }
+   ],
+   "objeto": "Construção da EMEI Igrejinha",
+   "empresa": "G. Marques Construções Ltda.",
+   "cnpj": "41.500.210/0001-26",
+   "valorObra": 886364.0,
+   "valorAditivo": 0.0,
+   "valorPago": 135116.58,
+   "dataInicio": "2025-06-02",
+   "previsaoConclusao": "2025-09-18",
+   "situacao": "Paralisada",
+   "medicao": 15.24,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": true,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2025.028",
+   "historico": [
+    {
+     "mes": "2025-05",
+     "medicao": 6.25,
+     "situacao": "Em andamento",
+     "valorPago": 306617.65
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 18.24,
+     "situacao": "Em andamento",
+     "valorPago": 894886.9
+    },
+    {
+     "mes": "2025-07",
+     "medicao": 18.24,
+     "situacao": "Em andamento",
+     "valorPago": 894886.9
+    },
+    {
+     "mes": "2025-08",
+     "medicao": 33.45,
+     "situacao": "Em andamento",
+     "valorPago": 1641028.0
+    },
+    {
+     "mes": "2025-09",
+     "medicao": 41.07,
+     "situacao": "Em andamento",
+     "valorPago": 2014815.26
+    },
+    {
+     "mes": "2025-10",
+     "medicao": 41.07,
+     "situacao": "Em andamento",
+     "valorPago": 2014815.26
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 60.03,
+     "situacao": "Em andamento",
+     "valorPago": 2945006.45
+    },
+    {
+     "mes": "2026-01",
+     "medicao": 60.03,
+     "situacao": "Em andamento",
+     "valorPago": 2945006.45
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 80.42,
+     "situacao": "Em andamento",
+     "valorPago": 3945006.45
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 80.42,
+     "situacao": "Em andamento",
+     "valorPago": 3945006.45
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 87.77,
+     "situacao": "Em andamento",
+     "valorPago": 4891040.31
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 100.0,
+     "situacao": "Concluída",
+     "valorPago": 5572386.81
+    }
+   ],
+   "objeto": "Requalificação do espaço esportivo do campo do Cerâmica",
+   "empresa": "Martins Construção",
+   "cnpj": "13.540.548/0001-76",
+   "valorObra": 4905625.73,
+   "valorAditivo": 666761.08,
+   "valorPago": 5572386.81,
+   "dataInicio": "2025-02-26",
+   "previsaoConclusao": "2026-06-25",
+   "situacao": "Concluída",
+   "medicao": 100.0,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": "Cerâmica",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2025.056",
+   "historico": [
+    {
+     "mes": "2025-03",
+     "medicao": 0.0,
+     "situacao": "Não inciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-04",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-07",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-08",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-09",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-10",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-01",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Contenção da Encosta - Rua Maria Florice",
+   "empresa": "GML ENGENHARIA LTDA.",
+   "cnpj": "35.793.134/0001-91",
+   "valorObra": 2538566.11,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": "2025-09-15",
+   "previsaoConclusao": "2026-06-20",
+   "situacao": "Em andamento",
+   "medicao": 0.0,
+   "mesesSemAndar": 4,
+   "paradaDetectada": true,
+   "atrasada": true,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2025.057",
+   "historico": [
+    {
+     "mes": "2025-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 11.26,
+     "situacao": "Em andamento",
+     "valorPago": 135199.58
+    },
+    {
+     "mes": "2025-07",
+     "medicao": 25.38,
+     "situacao": "",
+     "valorPago": 304751.51
+    },
+    {
+     "mes": "2025-08",
+     "medicao": 46.64,
+     "situacao": "Em andamento",
+     "valorPago": 560048.65
+    },
+    {
+     "mes": "2025-09",
+     "medicao": 57.17,
+     "situacao": "Em andamento",
+     "valorPago": 686547.24
+    },
+    {
+     "mes": "2025-10",
+     "medicao": 82.12,
+     "situacao": "Em andamento",
+     "valorPago": 986141.0
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 82.12,
+     "situacao": "Em andamento",
+     "valorPago": 986141.0
+    },
+    {
+     "mes": "2026-01",
+     "medicao": 82.12,
+     "situacao": "Em andamento",
+     "valorPago": 986141.0
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 82.12,
+     "situacao": "Em andamento",
+     "valorPago": 986141.0
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 82.12,
+     "situacao": "Em andamento",
+     "valorPago": 986141.0
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 82.12,
+     "situacao": "Em andamento",
+     "valorPago": 986141.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 82.12,
+     "situacao": "Em andamento",
+     "valorPago": 986141.0
+    }
+   ],
+   "objeto": "Construção Espaço Esportivo no Bairro Amazônia",
+   "empresa": "MMS PINOVA EQUIPAMENTOS / E INSTALAÇÕES ESPORTIVAS S.A.",
+   "cnpj": "17.992.979/0001-24",
+   "valorObra": 1200869.33,
+   "valorAditivo": 28353.82,
+   "valorPago": 986141.0,
+   "dataInicio": "2025-05-05",
+   "previsaoConclusao": "2025-12-24",
+   "situacao": "Em andamento",
+   "medicao": 82.12,
+   "mesesSemAndar": 7,
+   "paradaDetectada": true,
+   "atrasada": true,
+   "bairro": "Amazônia",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2025.083",
+   "historico": [
+    {
+     "mes": "2025-09",
+     "medicao": 2.67,
+     "situacao": "Em andamento",
+     "valorPago": 80044.88
+    },
+    {
+     "mes": "2025-10",
+     "medicao": 10.96,
+     "situacao": "Em andamento",
+     "valorPago": 328636.91
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 10.96,
+     "situacao": "Em andamento",
+     "valorPago": 328636.91
+    },
+    {
+     "mes": "2026-01",
+     "medicao": 18.37,
+     "situacao": "Em andamento",
+     "valorPago": 550926.53
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 23.5,
+     "situacao": "Em andamento",
+     "valorPago": 705048.53
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 23.5,
+     "situacao": "Em andamento",
+     "valorPago": 705048.53
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 36.46,
+     "situacao": "Em andamento",
+     "valorPago": 1093765.47
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 36.46,
+     "situacao": "Em andamento",
+     "valorPago": 1093765.47
+    }
+   ],
+   "objeto": "Manutenção de escadarias em diversas vias do Município",
+   "empresa": "COMPANHIA MUNICIPAL DE HABITAÇÃO E INCLUSÃO PRODUTIVA - EMCASA",
+   "cnpj": "23.871.429/0001-50",
+   "valorObra": 2999724.56,
+   "valorAditivo": 0.0,
+   "valorPago": 1093765.47,
+   "dataInicio": "2025-05-26",
+   "previsaoConclusao": "2026-05-26",
+   "situacao": "Em andamento",
+   "medicao": 36.46,
+   "mesesSemAndar": 2,
+   "paradaDetectada": false,
+   "atrasada": true,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2025.088",
+   "historico": [
+    {
+     "mes": "2025-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 26.78,
+     "situacao": "Em andamento",
+     "valorPago": 329027.54
+    },
+    {
+     "mes": "2025-07",
+     "medicao": 67.51,
+     "situacao": "Em andamento",
+     "valorPago": 829422.6
+    },
+    {
+     "mes": "2025-08",
+     "medicao": 96.34,
+     "situacao": "Em andamento",
+     "valorPago": 1183536.9
+    },
+    {
+     "mes": "2025-09",
+     "medicao": 96.34,
+     "situacao": "Em andamento",
+     "valorPago": 1183536.9
+    },
+    {
+     "mes": "2025-10",
+     "medicao": 96.34,
+     "situacao": "Em andamento",
+     "valorPago": 1183536.9
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 100.0,
+     "situacao": "Encerrada",
+     "valorPago": 1429111.05
+    }
+   ],
+   "objeto": "Reestruturação Viária do Moinho Zona Norte",
+   "empresa": "RIBEIRO ALVIM ENGENHARIA",
+   "cnpj": "18.137.190/0001-59",
+   "valorObra": 1228537.12,
+   "valorAditivo": 200575.37,
+   "valorPago": 1429111.05,
+   "dataInicio": "2025-05-13",
+   "previsaoConclusao": "2026-02-13",
+   "situacao": "Encerrada",
+   "medicao": 100.0,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "01.2025.100",
+   "historico": [
+    {
+     "mes": "2025-06",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-07",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-08",
+     "medicao": 39.72,
+     "situacao": "Em andamento",
+     "valorPago": 1184351.98
+    },
+    {
+     "mes": "2025-09",
+     "medicao": 69.7,
+     "situacao": "Em andamento",
+     "valorPago": 2078543.22
+    },
+    {
+     "mes": "2025-10",
+     "medicao": 69.7,
+     "situacao": "Em andamento",
+     "valorPago": 2078543.22
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 69.7,
+     "situacao": "Em andamento",
+     "valorPago": 2078543.22
+    },
+    {
+     "mes": "2026-01",
+     "medicao": 93.35,
+     "situacao": "Em andamento",
+     "valorPago": 2783607.77
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 93.35,
+     "situacao": "Em andamento",
+     "valorPago": 2783607.77
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 93.35,
+     "situacao": "Em andamento",
+     "valorPago": 2783607.77
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 93.35,
+     "situacao": "Em andamento",
+     "valorPago": 2783607.77
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 100.0,
+     "situacao": "Concluída",
+     "valorPago": 2982058.18
+    }
+   ],
+   "objeto": "Elaboração de projeto executivo e execução de obras de construção de ponte e contenção de talude no córrego do Bairro Carlos Chagas",
+   "empresa": "SOCIEDADE EMPRESÁRIA MONTREAL CONSTRUÇÕES LTDA",
+   "cnpj": "04.843.023/0001-19",
+   "valorObra": 2982058.18,
+   "valorAditivo": 0.0,
+   "valorPago": 2982058.18,
+   "dataInicio": "2025-06-16",
+   "previsaoConclusao": "2026-06-08",
+   "situacao": "Concluída",
+   "medicao": 100.0,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": "Carlos Chagas",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2025.106",
+   "historico": [
+    {
+     "mes": "2025-06",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 45267.22
+    },
+    {
+     "mes": "2025-07",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-08",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-09",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-10",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-11",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-01",
+     "medicao": 25.92,
+     "situacao": "Em andamento",
+     "valorPago": 126175.42
+    },
+    {
+     "mes": "2026-02",
+     "medicao": 25.92,
+     "situacao": "Em andamento",
+     "valorPago": 126175.42
+    },
+    {
+     "mes": "2026-03",
+     "medicao": 25.92,
+     "situacao": "Em andamento",
+     "valorPago": 126175.42
+    },
+    {
+     "mes": "2026-04",
+     "medicao": 100.0,
+     "situacao": "Finalizado",
+     "valorPago": 486769.41
+    }
+   ],
+   "objeto": "Execução de Cobertura na Quadra do Bairro Cidade do Sol",
+   "empresa": "MARTINS CONSTRUÇÃO CIVIL E AMBIENTAL LTDA",
+   "cnpj": "13.540.548/0001-78",
+   "valorObra": 387438.52,
+   "valorAditivo": 99330.89,
+   "valorPago": 486769.41,
+   "dataInicio": "2025-09-30",
+   "previsaoConclusao": "2026-07-10",
+   "situacao": "Finalizado",
+   "medicao": 100.0,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": "Cidade do Sol",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2026.049",
+   "historico": [
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Projeto e Execução de Drenagem e Esgotamento Sanitário bairro São Pedro - Fase 2",
+   "empresa": "CONSÓRCIO CÓRREGO SÃO PEDRO",
+   "cnpj": "66.123.540/0001-70",
+   "valorObra": 36702690.58,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": "2026-04-22",
+   "previsaoConclusao": "2027-04-22",
+   "situacao": "Em andamento",
+   "medicao": 0.0,
+   "mesesSemAndar": 2,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": "São Pedro",
+   "abrangencia": "unico"
+  },
+  {
+   "contrato": "01.2026.056",
+   "historico": [
+    {
+     "mes": "2026-04",
+     "medicao": 0.0,
+     "situacao": "Não iniciada",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2026-05",
+     "medicao": 0.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    }
+   ],
+   "objeto": "Contratação de Empresa para Prestação de Serviços de Engenharia para troca de cobertura na Escola Municipal Reynaldo de Andrade",
+   "empresa": "PURA ENGENHARIA LTDA",
+   "cnpj": "41.723.571/0001-31",
+   "valorObra": 158685.95,
+   "valorAditivo": 0.0,
+   "valorPago": 0.0,
+   "dataInicio": "-",
+   "previsaoConclusao": "2026-09-29",
+   "situacao": "Em andamento",
+   "medicao": 0.0,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "12.023.241",
+   "historico": [
+    {
+     "mes": "2025-04",
+     "medicao": 31.0,
+     "situacao": "Em andamento",
+     "valorPago": 660415.75
+    },
+    {
+     "mes": "2025-05",
+     "medicao": 31.0,
+     "situacao": "Em andamento",
+     "valorPago": 0.0
+    },
+    {
+     "mes": "2025-06",
+     "medicao": 98.99,
+     "situacao": "Encerrada",
+     "valorPago": 2134114.83
+    }
+   ],
+   "objeto": "Reforma da Praça do Riachuelo",
+   "empresa": "MARTINS CONSTRUÇÃO CIVIL E AMBIENTAL LTDA",
+   "cnpj": "13.540.548/0001-76",
+   "valorObra": 1442568.94,
+   "valorAditivo": 720858.24,
+   "valorPago": 2134114.83,
+   "dataInicio": "2023-11-09",
+   "previsaoConclusao": "2025-08-08",
+   "situacao": "Encerrada",
+   "medicao": 98.99,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": true,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "12.025.027",
+   "historico": [
+    {
+     "mes": "2025-04",
+     "medicao": 68.83,
+     "situacao": "Paralisada",
+     "valorPago": 946522.9
+    }
+   ],
+   "objeto": "Construção da EMEI Igrejinha",
+   "empresa": "G. Marques Construções Ltda.",
+   "cnpj": "41.500.210/0001-26",
+   "valorObra": 886364.0,
+   "valorAditivo": 0.0,
+   "valorPago": 946522.9,
+   "dataInicio": null,
+   "previsaoConclusao": null,
+   "situacao": "Paralisada",
+   "medicao": 68.83,
+   "mesesSemAndar": 0,
+   "paradaDetectada": false,
+   "atrasada": false,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  },
+  {
+   "contrato": "12.2023.241",
+   "historico": [
+    {
+     "mes": "2025-02",
+     "medicao": 29.13,
+     "situacao": "Em andamento",
+     "valorPago": 420238.2
+    }
+   ],
+   "objeto": "Reforma da Praça do Riachuelo",
+   "empresa": "MARTINS CONSTRUÇÃO CIVIL E AMBIENTAL LTDA",
+   "cnpj": "13.540.548/0001-76",
+   "valorObra": 1442568.94,
+   "valorAditivo": 0.0,
+   "valorPago": 420238.2,
+   "dataInicio": "2023-11-09",
+   "previsaoConclusao": "2025-08-08",
+   "situacao": "Em andamento",
+   "medicao": 29.13,
+   "mesesSemAndar": 1,
+   "paradaDetectada": false,
+   "atrasada": true,
+   "bairro": null,
+   "abrangencia": "nao_identificado"
+  }
+ ]
+}
