@@ -33,7 +33,9 @@
   "naoIniciadas": 5,
   "paradasDetectadas": 11,
   "atrasadas": 0,
-  "bairrosIdentificados": 19
+  "bairrosIdentificados": 19,
+  "abaixoDoRitmo": 2,
+  "prazosProrrogados": 12
  },
  "obras": [
   {
@@ -43,25 +45,29 @@
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2028-11-27"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2028-11-27"
     },
     {
      "mes": "2026-06",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2030-04-27"
     },
     {
      "mes": "2026-07",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2030-04-27"
     }
    ],
    "objeto": "Elaboração de projetos básicos e executivos de engenharia, bem como execução das obras de Macrodrenagem e Esgotamento Sanitário no bairro de Santa Luzia, Juiz de Fora – MG, com a Implantação do Coletor Tronco Santa Luzia, margem esquerda e direita",
@@ -77,6 +83,14 @@
    "mesesSemAndar": 4,
    "paradaDetectada": true,
    "atrasada": false,
+   "previsaoOriginal": "2028-11-27",
+   "prorrogacaoDias": 516,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 5.6,
+    "diferenca": 5.6
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Santa Luzia",
    "abrangencia": "unico"
   },
@@ -87,37 +101,43 @@
      "mes": "2026-02",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2028-07-28"
     },
     {
      "mes": "2026-03",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2028-07-28"
     },
     {
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2028-07-28"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2028-07-28"
     },
     {
      "mes": "2026-06",
      "medicao": 0.56,
      "situacao": "Em andamento",
-     "valorPago": 495451.75
+     "valorPago": 495451.75,
+     "previsao": "2028-05-28"
     },
     {
      "mes": "2026-07",
      "medicao": 0.56,
      "situacao": "Em andamento",
-     "valorPago": 495451.75
+     "valorPago": 495451.75,
+     "previsao": "2028-05-28"
     }
    ],
    "objeto": "Macrodrenagem Bairro Industrial",
@@ -133,6 +153,14 @@
    "mesesSemAndar": 2,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2028-07-28",
+   "prorrogacaoDias": -61,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 17.0,
+    "diferenca": 16.4
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Industrial",
    "abrangencia": "unico"
   },
@@ -143,85 +171,99 @@
      "mes": "2025-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-08-15"
     },
     {
      "mes": "2025-06",
      "medicao": 14.2,
      "situacao": "Em andamento",
-     "valorPago": 5681026.34
+     "valorPago": 5681026.34,
+     "previsao": "2026-08-15"
     },
     {
      "mes": "2025-07",
      "medicao": 23.47,
      "situacao": "Em andamento",
-     "valorPago": 9388269.65
+     "valorPago": 9388269.65,
+     "previsao": "2026-08-15"
     },
     {
      "mes": "2025-08",
      "medicao": 28.61,
      "situacao": "Em andamento",
-     "valorPago": 11446457.21
+     "valorPago": 11446457.21,
+     "previsao": "2026-08-15"
     },
     {
      "mes": "2025-09",
      "medicao": 33.93,
      "situacao": "Em andamento",
-     "valorPago": 13573759.41
+     "valorPago": 13573759.41,
+     "previsao": "2026-08-15"
     },
     {
      "mes": "2025-10",
      "medicao": 37.23,
      "situacao": "Em andamento",
-     "valorPago": 14894855.75
+     "valorPago": 14894855.75,
+     "previsao": "2026-08-15"
     },
     {
      "mes": "2025-11",
      "medicao": 46.24,
      "situacao": "Em andamento",
-     "valorPago": 18498249.48
+     "valorPago": 18498249.48,
+     "previsao": "2026-08-15"
     },
     {
      "mes": "2026-01",
      "medicao": 49.33,
      "situacao": "Em andamento",
-     "valorPago": 19732849.83
+     "valorPago": 19732849.83,
+     "previsao": "2026-08-15"
     },
     {
      "mes": "2026-02",
      "medicao": 51.62,
      "situacao": "Em andamento",
-     "valorPago": 20652076.75
+     "valorPago": 20652076.75,
+     "previsao": "2026-08-15"
     },
     {
      "mes": "2026-03",
      "medicao": 51.62,
      "situacao": "Em andamento",
-     "valorPago": 20652076.75
+     "valorPago": 20652076.75,
+     "previsao": "2026-08-15"
     },
     {
      "mes": "2026-04",
      "medicao": 58.52,
      "situacao": "Em andamento",
-     "valorPago": 23409368.95
+     "valorPago": 23409368.95,
+     "previsao": "2026-08-15"
     },
     {
      "mes": "2026-05",
      "medicao": 65.39,
      "situacao": "Em andamento",
-     "valorPago": 26159916.75
+     "valorPago": 26159916.75,
+     "previsao": "2026-08-15"
     },
     {
      "mes": "2026-06",
      "medicao": 69.97,
      "situacao": "Concluída",
-     "valorPago": 27992330.65
+     "valorPago": 27992330.65,
+     "previsao": "2026-08-15"
     },
     {
      "mes": "2026-07",
      "medicao": 73.31,
      "situacao": "Concluída",
-     "valorPago": 29329028.24
+     "valorPago": 29329028.24,
+     "previsao": "2026-08-15"
     }
    ],
    "objeto": "Execução de pavimentação asfáltica em vias urbanas, incluindo usinagem",
@@ -237,6 +279,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2026-08-15",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 96.6,
+    "diferenca": 23.3
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -247,37 +297,43 @@
      "mes": "2026-02",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-01-19"
     },
     {
      "mes": "2026-03",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-01-19"
     },
     {
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-01-19"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-01-19"
     },
     {
      "mes": "2026-06",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-01-19"
     },
     {
      "mes": "2026-07",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-01-19"
     }
    ],
    "objeto": "Elaboração dos projetos básico e executivo de engenharia, bem como a execução da 1ª fase das obras de macrodrenagem e intervenções associadas na bacia do Córrego São Pedro, localizada no bairro Mariano Procópio, no município de Juiz de Fora/MG",
@@ -293,6 +349,11 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2027-01-19",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": null,
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "varios"
   },
@@ -303,43 +364,50 @@
      "mes": "2026-01",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-07-06"
     },
     {
      "mes": "2026-02",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-07-06"
     },
     {
      "mes": "2026-03",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-07-06"
     },
     {
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-07-06"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-07-06"
     },
     {
      "mes": "2026-06",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-07-06"
     },
     {
      "mes": "2026-07",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-07-06"
     }
    ],
    "objeto": "Construção do Centro Comunitário pela Vida em Juiz de Fora - CONVIVE",
@@ -355,6 +423,11 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2027-07-06",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": null,
+   "abaixoDoRitmo": false,
    "bairro": "Centro",
    "abrangencia": "unico"
   },
@@ -365,13 +438,15 @@
      "mes": "2026-06",
      "medicao": 43.18,
      "situacao": "Em andamento",
-     "valorPago": 5491849.19
+     "valorPago": 5491849.19,
+     "previsao": "2027-01-16"
     },
     {
      "mes": "2026-07",
      "medicao": 43.18,
      "situacao": "Em andamento",
-     "valorPago": 5491849.19
+     "valorPago": 5491849.19,
+     "previsao": "2027-01-16"
     }
    ],
    "objeto": "Prestação de Serviços de Engenharia para Execução de Remodelação e Extensão de Rede de Drenagem em Diversas Ruas do Município de Juiz de Fora",
@@ -387,6 +462,14 @@
    "mesesSemAndar": 2,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2027-01-16",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 84.6,
+    "diferenca": 41.4
+   },
+   "abaixoDoRitmo": true,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -397,49 +480,57 @@
      "mes": "2025-11",
      "medicao": null,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-08-24"
     },
     {
      "mes": "2026-01",
      "medicao": null,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-08-24"
     },
     {
      "mes": "2026-02",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-08-24"
     },
     {
      "mes": "2026-03",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-08-24"
     },
     {
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-08-24"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-08-24"
     },
     {
      "mes": "2026-06",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-08-24"
     },
     {
      "mes": "2026-07",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-08-24"
     }
    ],
    "objeto": "EXECUÇÃO DE CONTENÇÕES DE ENCOSTAS NA SUBÁREA SE07 – AVENIDA ANTÔNIO MIRANDA, VILA IDEAL/SOLIDARIEDADE – P1 E P2",
@@ -455,6 +546,14 @@
    "mesesSemAndar": 6,
    "paradaDetectada": true,
    "atrasada": false,
+   "previsaoOriginal": "2027-08-24",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 29.4,
+    "diferenca": 29.4
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Vila Ideal",
    "abrangencia": "unico"
   },
@@ -465,49 +564,57 @@
      "mes": "2025-11",
      "medicao": null,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-06-29"
     },
     {
      "mes": "2026-01",
      "medicao": null,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-06-29"
     },
     {
      "mes": "2026-02",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-06-29"
     },
     {
      "mes": "2026-03",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-06-29"
     },
     {
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-06-29"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-06-29"
     },
     {
      "mes": "2026-06",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-06-29"
     },
     {
      "mes": "2026-07",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-06-29"
     }
    ],
    "objeto": "ELABORAÇÃO DE PROJETOS BÁSICO E EXECUTIVO E EXECUÇÃO DAS OBRAS DE CONSTRUÇÃO DA ESCOLA EM TEMPO INTEGRAL MODELO 5 SALAS NO BAIRRO MARILÂNDIA",
@@ -523,6 +630,14 @@
    "mesesSemAndar": 6,
    "paradaDetectada": true,
    "atrasada": false,
+   "previsaoOriginal": "2027-06-29",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 41.3,
+    "diferenca": 41.3
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -533,25 +648,29 @@
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-03-28"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-03-28"
     },
     {
      "mes": "2026-06",
      "medicao": 14.39,
      "situacao": "Em andamento",
-     "valorPago": 1021076.23
+     "valorPago": 1021076.23,
+     "previsao": "2027-03-28"
     },
     {
      "mes": "2026-07",
      "medicao": 14.39,
      "situacao": "Em andamento",
-     "valorPago": 1021076.23
+     "valorPago": 1021076.23,
+     "previsao": "2027-03-28"
     }
    ],
    "objeto": "Construção da Casa da Mulher Brasileira",
@@ -567,6 +686,14 @@
    "mesesSemAndar": 2,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2027-03-28",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 25.2,
+    "diferenca": 10.8
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -577,37 +704,43 @@
      "mes": "2026-02",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-03-23"
     },
     {
      "mes": "2026-03",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-03-23"
     },
     {
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-03-23"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-03-23"
     },
     {
      "mes": "2026-06",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-03-23"
     },
     {
      "mes": "2026-07",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-03-23"
     }
    ],
    "objeto": "EXECUÇÃO DE CONTENÇÕES DE ENCOSTAS NAS SUBÁREAS C4.1 E C4.4, NO BAIRRO SANTA CECÍLIA",
@@ -623,6 +756,14 @@
    "mesesSemAndar": 6,
    "paradaDetectada": true,
    "atrasada": false,
+   "previsaoOriginal": "2027-03-23",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 25.2,
+    "diferenca": 25.2
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Santa Cecília",
    "abrangencia": "unico"
   },
@@ -633,13 +774,15 @@
      "mes": "2026-06",
      "medicao": 83.11,
      "situacao": "Concluída",
-     "valorPago": 3536467.55
+     "valorPago": 3536467.55,
+     "previsao": "2026-08-22"
     },
     {
      "mes": "2026-07",
      "medicao": 67.44,
      "situacao": "Concluída",
-     "valorPago": 3536467.55
+     "valorPago": 3536467.55,
+     "previsao": "2026-08-22"
     }
    ],
    "objeto": "Prestação de Serviços Especializados e Continuados de Engenharia para as Atividades Referentes a Limpeza Mecanizada e Desassoreamento do Rio Paraibuna, em Diversos Pontos, e dos Cursos Dágua do Município de Juiz De Fora",
@@ -655,6 +798,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2026-08-22",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 94.0,
+    "diferenca": 26.6
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -665,19 +816,22 @@
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-12-28"
     },
     {
      "mes": "2026-06",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-12-28"
     },
     {
      "mes": "2026-07",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-12-28"
     }
    ],
    "objeto": "Contratação semi-integrada para execução de obra para Construção da UBS Leste no bairro Centro",
@@ -693,6 +847,14 @@
    "mesesSemAndar": 3,
    "paradaDetectada": true,
    "atrasada": false,
+   "previsaoOriginal": "2027-12-28",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 10.9,
+    "diferenca": 10.9
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Centro",
    "abrangencia": "unico"
   },
@@ -703,19 +865,22 @@
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-12-28"
     },
     {
      "mes": "2026-06",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-12-28"
     },
     {
      "mes": "2026-07",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-12-28"
     }
    ],
    "objeto": "Contratação semi-integrada para execução de obra para Construção do CAPS Leste no bairro Centro",
@@ -731,6 +896,14 @@
    "mesesSemAndar": 3,
    "paradaDetectada": true,
    "atrasada": false,
+   "previsaoOriginal": "2027-12-28",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 10.9,
+    "diferenca": 10.9
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Centro",
    "abrangencia": "unico"
   },
@@ -741,13 +914,15 @@
      "mes": "2026-06",
      "medicao": 99.99,
      "situacao": "Em andamento",
-     "valorPago": 3682921.16
+     "valorPago": 3682921.16,
+     "previsao": "2027-01-01"
     },
     {
      "mes": "2026-07",
      "medicao": 99.99,
      "situacao": "Em andamento",
-     "valorPago": 3682921.16
+     "valorPago": 3682921.16,
+     "previsao": "2027-01-01"
     }
    ],
    "objeto": "Cadastrar os pagamentos efetuados por outras Secretarias utilzando o FINISA",
@@ -763,6 +938,14 @@
    "mesesSemAndar": 2,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2027-01-01",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 78.0,
+    "diferenca": -22.0
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -773,79 +956,92 @@
      "mes": "2025-06",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-20"
     },
     {
      "mes": "2025-07",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-20"
     },
     {
      "mes": "2025-08",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-20"
     },
     {
      "mes": "2025-09",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-20"
     },
     {
      "mes": "2025-10",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-20"
     },
     {
      "mes": "2025-11",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-20"
     },
     {
      "mes": "2026-01",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-11-10"
     },
     {
      "mes": "2026-02",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-11-10"
     },
     {
      "mes": "2026-03",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-11-10"
     },
     {
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-11-10"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-11-10"
     },
     {
      "mes": "2026-06",
      "medicao": 8.1,
      "situacao": "Em andamento",
-     "valorPago": 249676.93
+     "valorPago": 249676.93,
+     "previsao": "2027-11-10"
     },
     {
      "mes": "2026-07",
      "medicao": 8.1,
      "situacao": "Em andamento",
-     "valorPago": 249676.93
+     "valorPago": 249676.93,
+     "previsao": "2027-11-10"
     }
    ],
    "objeto": "Serviços de Pavimentação Asfáltica da Avenida Eugênio do Nascimento",
@@ -861,6 +1057,14 @@
    "mesesSemAndar": 2,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2025-11-20",
+   "prorrogacaoDias": 720,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 10.2,
+    "diferenca": 2.1
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -871,25 +1075,29 @@
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-02-17"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-02-17"
     },
     {
      "mes": "2026-06",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-02-17"
     },
     {
      "mes": "2026-07",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-02-17"
     }
    ],
    "objeto": "Elaboração dos projetos básico e executivo de engenharia, bem como a execução das obras de contenção de encosta na Rua José Claro Dia, localizada no bairro Dom Bosco",
@@ -905,6 +1113,14 @@
    "mesesSemAndar": 4,
    "paradaDetectada": true,
    "atrasada": false,
+   "previsaoOriginal": "2027-02-17",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 32.1,
+    "diferenca": 32.1
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Dom Bosco",
    "abrangencia": "unico"
   },
@@ -915,7 +1131,8 @@
      "mes": "2026-07",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-09-29"
     }
    ],
    "objeto": "Execução de contenção de encosta na Rua Geraldo Albano Fernandes, Bairro Cidade do Sol, Juiz de Fora/MG",
@@ -931,6 +1148,11 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2027-09-29",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": null,
+   "abaixoDoRitmo": false,
    "bairro": "Cidade do Sol",
    "abrangencia": "unico"
   },
@@ -941,25 +1163,29 @@
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-01-01"
     },
     {
      "mes": "2026-05",
      "medicao": 9.71,
      "situacao": "Em andamento",
-     "valorPago": 228862.83
+     "valorPago": 228862.83,
+     "previsao": "2027-01-01"
     },
     {
      "mes": "2026-06",
      "medicao": 10.36,
      "situacao": "Em andamento",
-     "valorPago": 244195.67
+     "valorPago": 244195.67,
+     "previsao": "2027-01-01"
     },
     {
      "mes": "2026-07",
      "medicao": 37.38,
      "situacao": "Em andamento",
-     "valorPago": 880956.05
+     "valorPago": 880956.05,
+     "previsao": "2027-01-01"
     }
    ],
    "objeto": "Execução das obras de canalização do Córrego Santa Cruz, na Avenida Garcia Rodrigues Paes, no Bairro Araújo",
@@ -975,6 +1201,14 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2027-01-01",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 41.2,
+    "diferenca": 3.8
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Santa Cruz",
    "abrangencia": "unico"
   },
@@ -985,67 +1219,78 @@
      "mes": "2025-08",
      "medicao": 9.86,
      "situacao": "Em andamento",
-     "valorPago": 230330.3
+     "valorPago": 230330.3,
+     "previsao": "2026-05-21"
     },
     {
      "mes": "2025-09",
      "medicao": 31.52,
      "situacao": "Em andamento",
-     "valorPago": 736486.07
+     "valorPago": 736486.07,
+     "previsao": "2026-05-21"
     },
     {
      "mes": "2025-10",
      "medicao": 42.48,
      "situacao": "Em andamento",
-     "valorPago": 992739.08
+     "valorPago": 992739.08,
+     "previsao": "2026-05-21"
     },
     {
      "mes": "2025-11",
      "medicao": 55.03,
      "situacao": "Em andamento",
-     "valorPago": 1285927.79
+     "valorPago": 1285927.79,
+     "previsao": "2026-05-21"
     },
     {
      "mes": "2026-01",
      "medicao": 64.91,
      "situacao": "Em andamento",
-     "valorPago": 1516716.9
+     "valorPago": 1516716.9,
+     "previsao": "2026-05-21"
     },
     {
      "mes": "2026-02",
      "medicao": 51.47,
      "situacao": "Em andamento",
-     "valorPago": 1803613.44
+     "valorPago": 1803613.44,
+     "previsao": "2026-05-21"
     },
     {
      "mes": "2026-03",
      "medicao": 51.47,
      "situacao": "Em andamento",
-     "valorPago": 1803613.44
+     "valorPago": 1803613.44,
+     "previsao": "2026-05-21"
     },
     {
      "mes": "2026-04",
      "medicao": 59.86,
      "situacao": "Em andamento",
-     "valorPago": 2097781.63
+     "valorPago": 2097781.63,
+     "previsao": "2026-05-21"
     },
     {
      "mes": "2026-05",
      "medicao": 71.13,
      "situacao": "Em andamento",
-     "valorPago": 2492723.56
+     "valorPago": 2492723.56,
+     "previsao": "2026-05-21"
     },
     {
      "mes": "2026-06",
      "medicao": 80.64,
      "situacao": "Concluída",
-     "valorPago": 2825929.87
+     "valorPago": 2825929.87,
+     "previsao": "2026-09-25"
     },
     {
      "mes": "2026-07",
      "medicao": 96.58,
      "situacao": "Em andamento",
-     "valorPago": 3384618.64
+     "valorPago": 3384618.64,
+     "previsao": "2026-09-25"
     }
    ],
    "objeto": "Reurbanização da Avenida JK, Barreira do Triunfo",
@@ -1061,6 +1306,14 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2026-05-21",
+   "prorrogacaoDias": 127,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 87.0,
+    "diferenca": -9.6
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1071,19 +1324,22 @@
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-01-08"
     },
     {
      "mes": "2026-06",
      "medicao": 29.5,
      "situacao": "Em andamento",
-     "valorPago": 688313.23
+     "valorPago": 688313.23,
+     "previsao": "2027-01-08"
     },
     {
      "mes": "2026-07",
      "medicao": 29.5,
      "situacao": "Em andamento",
-     "valorPago": 688313.23
+     "valorPago": 688313.23,
+     "previsao": "2027-01-08"
     }
    ],
    "objeto": "Execução das obras de canalização do córrego Matirumbide na Rua Professor Francisco Faria, Bairro Bonfim",
@@ -1099,6 +1355,14 @@
    "mesesSemAndar": 2,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2027-01-08",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 32.9,
+    "diferenca": 3.4
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1109,13 +1373,15 @@
      "mes": "2026-06",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-07-02"
     },
     {
      "mes": "2026-07",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-07-02"
     }
    ],
    "objeto": "Execução de obra para Reforma da UBS do bairro Marumbi",
@@ -1131,6 +1397,14 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2027-07-02",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 1.2,
+    "diferenca": 1.2
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Marumbi",
    "abrangencia": "unico"
   },
@@ -1141,25 +1415,29 @@
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2028-01-12"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2028-01-12"
     },
     {
      "mes": "2026-06",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2028-01-13"
     },
     {
      "mes": "2026-07",
      "medicao": 3.85,
      "situacao": "Em andamento",
-     "valorPago": 76068.12
+     "valorPago": 76068.12,
+     "previsao": "2028-01-13"
     }
    ],
    "objeto": "Contratação de empresa especializada para execução das obras de Construção da UBS Parque Independência",
@@ -1175,6 +1453,14 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2028-01-12",
+   "prorrogacaoDias": 1,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 15.2,
+    "diferenca": 11.3
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Parque Independência",
    "abrangencia": "unico"
   },
@@ -1185,55 +1471,64 @@
      "mes": "2025-10",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-05-23"
     },
     {
      "mes": "2025-11",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-05-23"
     },
     {
      "mes": "2026-01",
      "medicao": 11.06,
      "situacao": "Em andamento",
-     "valorPago": 114145.96
+     "valorPago": 114145.96,
+     "previsao": "2026-05-23"
     },
     {
      "mes": "2026-02",
      "medicao": 40.89,
      "situacao": "Em andamento",
-     "valorPago": 421987.02
+     "valorPago": 421987.02,
+     "previsao": "2026-05-23"
     },
     {
      "mes": "2026-03",
      "medicao": 40.89,
      "situacao": "Em andamento",
-     "valorPago": 421987.02
+     "valorPago": 421987.02,
+     "previsao": "2026-05-23"
     },
     {
      "mes": "2026-04",
      "medicao": 54.73,
      "situacao": "Em andamento",
-     "valorPago": 564911.45
+     "valorPago": 564911.45,
+     "previsao": "2026-05-23"
     },
     {
      "mes": "2026-05",
      "medicao": 84.27,
      "situacao": "Em andamento",
-     "valorPago": 869718.15
+     "valorPago": 869718.15,
+     "previsao": "2026-05-23"
     },
     {
      "mes": "2026-06",
      "medicao": 100.0,
      "situacao": "Em andamento",
-     "valorPago": 1032094.77
+     "valorPago": 1032094.77,
+     "previsao": "2026-09-24"
     },
     {
      "mes": "2026-07",
      "medicao": 100.0,
      "situacao": "Em andamento",
-     "valorPago": 1032094.77
+     "valorPago": 1032094.77,
+     "previsao": "2026-09-24"
     }
    ],
    "objeto": "Contratação de empresa especializada para Prestação de Serviços de Engenharia para Complementação das Obras de Construção da EMEI Igrejinha",
@@ -1249,6 +1544,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2026-05-23",
+   "prorrogacaoDias": 124,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 82.7,
+    "diferenca": -17.3
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1259,13 +1562,15 @@
      "mes": "2026-06",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-08-21"
     },
     {
      "mes": "2026-07",
      "medicao": 16.67,
      "situacao": "Em andamento",
-     "valorPago": 157775.24
+     "valorPago": 157775.24,
+     "previsao": "2026-08-21"
     }
    ],
    "objeto": "pavimentação asfáltica de trecho da Avenida Brasil e de trecho da Rua Oscar Vidal",
@@ -1281,6 +1586,14 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2026-08-21",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 59.6,
+    "diferenca": 42.9
+   },
+   "abaixoDoRitmo": true,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1291,43 +1604,50 @@
      "mes": "2026-01",
      "medicao": 10.7,
      "situacao": "Em andamento",
-     "valorPago": 106688.45
+     "valorPago": 106688.45,
+     "previsao": "2026-08-26"
     },
     {
      "mes": "2026-02",
      "medicao": 31.08,
      "situacao": "Em andamento",
-     "valorPago": 309786.4
+     "valorPago": 309786.4,
+     "previsao": "2026-08-26"
     },
     {
      "mes": "2026-03",
      "medicao": 31.08,
      "situacao": "Em andamento",
-     "valorPago": 309786.4
+     "valorPago": 309786.4,
+     "previsao": "2026-08-26"
     },
     {
      "mes": "2026-04",
      "medicao": 42.75,
      "situacao": "Em andamento",
-     "valorPago": 426086.07
+     "valorPago": 426086.07,
+     "previsao": "2026-08-26"
     },
     {
      "mes": "2026-05",
      "medicao": 52.95,
      "situacao": "Em andamento",
-     "valorPago": 527823.15
+     "valorPago": 527823.15,
+     "previsao": "2026-08-26"
     },
     {
      "mes": "2026-06",
      "medicao": 60.38,
      "situacao": "Em andamento",
-     "valorPago": 601868.05
+     "valorPago": 601868.05,
+     "previsao": "2026-12-05"
     },
     {
      "mes": "2026-07",
      "medicao": 74.68,
      "situacao": "Em andamento",
-     "valorPago": 744387.65
+     "valorPago": 744387.65,
+     "previsao": "2026-12-05"
     }
    ],
    "objeto": "Construção Quadra com Vestiário e Adequações para AVCB na E.M. Doutor Cássio Vieira Marques",
@@ -1343,6 +1663,14 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2026-08-26",
+   "prorrogacaoDias": 101,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 63.1,
+    "diferenca": -11.6
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1353,103 +1681,120 @@
      "mes": "2025-02",
      "medicao": 56.19,
      "situacao": "Em andamento",
-     "valorPago": 523807.66
+     "valorPago": 523807.66,
+     "previsao": "2024-04-20"
     },
     {
      "mes": "2025-03",
      "medicao": 56.19,
      "situacao": "Em andamento",
-     "valorPago": 523807.66
+     "valorPago": 523807.66,
+     "previsao": "2024-04-20"
     },
     {
      "mes": "2025-04",
      "medicao": 56.19,
      "situacao": "Em andamento",
-     "valorPago": 523807.66
+     "valorPago": 523807.66,
+     "previsao": "2026-04-02"
     },
     {
      "mes": "2025-05",
      "medicao": 56.19,
      "situacao": "Em andamento",
-     "valorPago": 523807.66
+     "valorPago": 523807.66,
+     "previsao": "2024-04-20"
     },
     {
      "mes": "2025-06",
      "medicao": 56.19,
      "situacao": "Em andamento",
-     "valorPago": 523807.66
+     "valorPago": 523807.66,
+     "previsao": "2026-04-20"
     },
     {
      "mes": "2025-07",
      "medicao": null,
      "situacao": "",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-04-20"
     },
     {
      "mes": "2025-08",
      "medicao": 56.19,
      "situacao": "Em andamento",
-     "valorPago": 523807.66
+     "valorPago": 523807.66,
+     "previsao": "2026-04-20"
     },
     {
      "mes": "2025-09",
      "medicao": 56.19,
      "situacao": "Em andamento",
-     "valorPago": 523807.66
+     "valorPago": 523807.66,
+     "previsao": "2026-04-20"
     },
     {
      "mes": "2025-10",
      "medicao": 56.19,
      "situacao": "Em andamento",
-     "valorPago": 523807.66
+     "valorPago": 523807.66,
+     "previsao": "2026-04-20"
     },
     {
      "mes": "2025-11",
      "medicao": 56.19,
      "situacao": "Em andamento",
-     "valorPago": 523807.66
+     "valorPago": 523807.66,
+     "previsao": "2026-04-20"
     },
     {
      "mes": "2026-01",
      "medicao": 56.19,
      "situacao": "Em andamento",
-     "valorPago": 523807.66
+     "valorPago": 523807.66,
+     "previsao": "2026-04-20"
     },
     {
      "mes": "2026-02",
      "medicao": 56.19,
      "situacao": "Em andamento",
-     "valorPago": 523807.66
+     "valorPago": 523807.66,
+     "previsao": "2026-04-20"
     },
     {
      "mes": "2026-03",
      "medicao": 56.19,
      "situacao": "Em andamento",
-     "valorPago": 523807.66
+     "valorPago": 523807.66,
+     "previsao": "2026-04-20"
     },
     {
      "mes": "2026-04",
      "medicao": 56.19,
      "situacao": "Em andamento",
-     "valorPago": 523807.66
+     "valorPago": 523807.66,
+     "previsao": "2026-04-20"
     },
     {
      "mes": "2026-05",
      "medicao": 56.19,
      "situacao": "Em andamento",
-     "valorPago": 523807.66
+     "valorPago": 523807.66,
+     "previsao": "2026-04-20"
     },
     {
      "mes": "2026-06",
      "medicao": 82.7,
      "situacao": "Não iniciada",
-     "valorPago": 770935.35
+     "valorPago": 770935.35,
+     "previsao": "2027-04-20"
     },
     {
      "mes": "2026-07",
      "medicao": 82.7,
      "situacao": "Em andamento",
-     "valorPago": 770935.35
+     "valorPago": 770935.35,
+     "previsao": "2027-04-20"
     }
    ],
    "objeto": "prestação de serviços de engenharia para as obras de serviços complementares de pavimentação em diversas ruas de Juiz de Fora (Japiassu - Cascatinha, Santa Terezinha)",
@@ -1465,6 +1810,14 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2024-04-20",
+   "prorrogacaoDias": 1095,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 6.1,
+    "diferenca": -76.6
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "varios"
   },
@@ -1475,25 +1828,29 @@
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-05-25"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-05-25"
     },
     {
      "mes": "2026-06",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-01-28"
     },
     {
      "mes": "2026-07",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-01-28"
     }
    ],
    "objeto": "Revitalização de praça esportiva, no município de Juiz de Fora/MG (Praça do Grama)",
@@ -1509,6 +1866,11 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2027-05-25",
+   "prorrogacaoDias": -117,
+   "prazoProrrogado": false,
+   "ritmo": null,
+   "abaixoDoRitmo": false,
    "bairro": "Grama",
    "abrangencia": "unico"
   },
@@ -1519,25 +1881,29 @@
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-01-29"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-01-29"
     },
     {
      "mes": "2026-06",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-01-29"
     },
     {
      "mes": "2026-07",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-01-29"
     }
    ],
    "objeto": "Serviços de engenharia para construção de contenção da encosta situada na rua Stelina de Jesus, bairro Linhares, Juiz de Fora – MG",
@@ -1553,6 +1919,14 @@
    "mesesSemAndar": 3,
    "paradaDetectada": true,
    "atrasada": false,
+   "previsaoOriginal": "2027-01-29",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 31.6,
+    "diferenca": 31.6
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Linhares",
    "abrangencia": "unico"
   },
@@ -1563,25 +1937,29 @@
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-01-29"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-01-29"
     },
     {
      "mes": "2026-06",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-01-29"
     },
     {
      "mes": "2026-07",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-01-29"
     }
    ],
    "objeto": "Serviços de engenharia para contenção da encosta situada na rua Augusto Vicente Vieira, bairro São Tarcísio, Juiz de Fora - MG",
@@ -1597,6 +1975,14 @@
    "mesesSemAndar": 3,
    "paradaDetectada": true,
    "atrasada": false,
+   "previsaoOriginal": "2027-01-29",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 31.6,
+    "diferenca": 31.6
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1607,49 +1993,57 @@
      "mes": "2025-11",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-08-25"
     },
     {
      "mes": "2026-01",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-08-25"
     },
     {
      "mes": "2026-02",
      "medicao": 3.26,
      "situacao": "Em andamento",
-     "valorPago": 22193.52
+     "valorPago": 22193.52,
+     "previsao": "2026-08-25"
     },
     {
      "mes": "2026-03",
      "medicao": 3.26,
      "situacao": "Em andamento",
-     "valorPago": 22193.52
+     "valorPago": 22193.52,
+     "previsao": "2026-08-25"
     },
     {
      "mes": "2026-04",
      "medicao": 83.96,
      "situacao": "Em andamento",
-     "valorPago": 703500.06
+     "valorPago": 703500.06,
+     "previsao": "2026-08-25"
     },
     {
      "mes": "2026-05",
      "medicao": 83.96,
      "situacao": "Em andamento",
-     "valorPago": 703500.06
+     "valorPago": 703500.06,
+     "previsao": "2026-08-25"
     },
     {
      "mes": "2026-06",
      "medicao": 86.95,
      "situacao": "Concluída",
-     "valorPago": 728583.76
+     "valorPago": 728583.76,
+     "previsao": "2026-08-27"
     },
     {
      "mes": "2026-07",
      "medicao": 99.99,
      "situacao": "Concluída",
-     "valorPago": 837780.49
+     "valorPago": 837780.49,
+     "previsao": "2026-08-27"
     }
    ],
    "objeto": "ELABORAÇÃO DE PROJETO EXECUTIVO E EXECUÇÃO DAS OBRAS DE CONSTRUÇÃO DE CONTENÇÃO DE ENCOSTA NA RUA FRANCISCO ALTOMAR, BAIRRO IPIRANGA",
@@ -1665,6 +2059,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2026-08-25",
+   "prorrogacaoDias": 2,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 92.1,
+    "diferenca": -7.9
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Ipiranga",
    "abrangencia": "unico"
   },
@@ -1675,91 +2077,106 @@
      "mes": "2025-03",
      "medicao": 0.0,
      "situacao": "Não inciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-04",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-05",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-06",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-07",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-08",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-09",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-10",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2025-11",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-01",
      "medicao": 10.47,
      "situacao": "Em andamento",
-     "valorPago": 80666.57
+     "valorPago": 80666.57,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-02",
      "medicao": 47.93,
      "situacao": "Em andamento",
-     "valorPago": 369338.25
+     "valorPago": 369338.25,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-03",
      "medicao": 47.93,
      "situacao": "Em andamento",
-     "valorPago": 369338.25
+     "valorPago": 369338.25,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-04",
      "medicao": 61.34,
      "situacao": "Em andamento",
-     "valorPago": 472692.27
+     "valorPago": 472692.27,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-05",
      "medicao": 92.87,
      "situacao": "Em andamento",
-     "valorPago": 498993.98
+     "valorPago": 498993.98,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-07",
      "medicao": 99.62,
      "situacao": "Concluída",
-     "valorPago": 767668.49
+     "valorPago": 767668.49,
+     "previsao": "2026-11-14"
     }
    ],
    "objeto": "Serviços de engenharia para contenção da encosta situada na rua Alberto Agapito no bairro Jardim de Alá, Juiz de Fora - MG",
@@ -1775,6 +2192,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2025-11-14",
+   "prorrogacaoDias": 365,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 75.1,
+    "diferenca": -24.5
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1785,13 +2210,15 @@
      "mes": "2026-06",
      "medicao": 37.75,
      "situacao": "Concluída",
-     "valorPago": 164127.61
+     "valorPago": 164127.61,
+     "previsao": "2026-08-15"
     },
     {
      "mes": "2026-07",
      "medicao": 39.74,
      "situacao": "Concluída",
-     "valorPago": 172782.13
+     "valorPago": 172782.13,
+     "previsao": "2026-08-15"
     }
    ],
    "objeto": "Credenciamento de empresas habilitadas a receber para destinação final os Resíduos classe II B - classificados como Inertes",
@@ -1807,6 +2234,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2026-08-15",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 95.9,
+    "diferenca": 56.2
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1817,25 +2252,29 @@
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-02-17"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-02-17"
     },
     {
      "mes": "2026-06",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-02-17"
     },
     {
      "mes": "2026-07",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-02-17"
     }
    ],
    "objeto": "Elaboração dos projetos básico e executivo de engenharia, bem como a execução das obras de contenção de encosta na Rua Eunice Weaver, no bairro Carlos Chagas",
@@ -1851,6 +2290,14 @@
    "mesesSemAndar": 4,
    "paradaDetectada": true,
    "atrasada": false,
+   "previsaoOriginal": "2027-02-17",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 32.1,
+    "diferenca": 32.1
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Carlos Chagas",
    "abrangencia": "unico"
   },
@@ -1861,25 +2308,29 @@
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-11-12"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-11-12"
     },
     {
      "mes": "2026-06",
      "medicao": 57.84,
      "situacao": "Em andamento",
-     "valorPago": 239922.32
+     "valorPago": 239922.32,
+     "previsao": "2026-11-13"
     },
     {
      "mes": "2026-07",
      "medicao": 57.84,
      "situacao": "Em andamento",
-     "valorPago": 239922.32
+     "valorPago": 239922.32,
+     "previsao": "2026-11-13"
     }
    ],
    "objeto": "Contratação de empresa especializada para execução de obra para Reforma da UBS do bairro Nova Era",
@@ -1895,6 +2346,14 @@
    "mesesSemAndar": 2,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2026-11-12",
+   "prorrogacaoDias": 1,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 48.8,
+    "diferenca": -9.0
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Nova Era",
    "abrangencia": "unico"
   },
@@ -1905,97 +2364,113 @@
      "mes": "2025-03",
      "medicao": 0.0,
      "situacao": "Não inciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-04",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-05",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-06",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-07",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-08",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-09",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-10",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2025-11",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-01",
      "medicao": 14.25,
      "situacao": "Em andamento",
-     "valorPago": 84179.39
+     "valorPago": 84179.39,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-02",
      "medicao": 34.31,
      "situacao": "Em andamento",
-     "valorPago": 202658.33
+     "valorPago": 202658.33,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-03",
      "medicao": 34.31,
      "situacao": "Em andamento",
-     "valorPago": 202658.33
+     "valorPago": 202658.33,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-04",
      "medicao": 36.78,
      "situacao": "Em andamento",
-     "valorPago": 217258.86
+     "valorPago": 217258.86,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-05",
      "medicao": 57.4,
      "situacao": "Em andamento",
-     "valorPago": 237756.52
+     "valorPago": 237756.52,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-06",
      "medicao": 61.31,
      "situacao": "Em andamento",
-     "valorPago": 362187.46
+     "valorPago": 362187.46,
+     "previsao": "2026-11-14"
     },
     {
      "mes": "2026-07",
      "medicao": 77.6,
      "situacao": "Em andamento",
-     "valorPago": 458432.06
+     "valorPago": 458432.06,
+     "previsao": "2026-11-14"
     }
    ],
    "objeto": "Serviços de engenharia para contenção da encosta situada na rua João Abreu Filho – Ponte Preta, Juiz de Fora - MG",
@@ -2011,6 +2486,14 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2025-11-14",
+   "prorrogacaoDias": 365,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 75.1,
+    "diferenca": -2.5
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2021,7 +2504,8 @@
      "mes": "2026-07",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-12-24"
     }
    ],
    "objeto": "Contratação de empresa especializada na execução de Serviços Complementares na rua Dr. Romualdo - bairro São Mateus, Rua Barão de São Marcelino - bairro Alto dos Passos e Rua Paula Lima - bairro Centro,",
@@ -2037,6 +2521,11 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2027-12-24",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": null,
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "varios"
   },
@@ -2047,97 +2536,113 @@
      "mes": "2025-03",
      "medicao": 0.0,
      "situacao": "Não inciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-04",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-05",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-06",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-07",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-08",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-09",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-10",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-05-14"
     },
     {
      "mes": "2025-11",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-05-14"
     },
     {
      "mes": "2026-01",
      "medicao": 21.53,
      "situacao": "Em andamento",
-     "valorPago": 84641.61
+     "valorPago": 84641.61,
+     "previsao": "2026-05-14"
     },
     {
      "mes": "2026-02",
      "medicao": 35.65,
      "situacao": "Em andamento",
-     "valorPago": 140136.62
+     "valorPago": 140136.62,
+     "previsao": "2026-05-14"
     },
     {
      "mes": "2026-03",
      "medicao": 35.65,
      "situacao": "Em andamento",
-     "valorPago": 140136.62
+     "valorPago": 140136.62,
+     "previsao": "2026-05-14"
     },
     {
      "mes": "2026-04",
      "medicao": 37.65,
      "situacao": "Em andamento",
-     "valorPago": 147998.75
+     "valorPago": 147998.75,
+     "previsao": "2026-05-14"
     },
     {
      "mes": "2026-05",
      "medicao": 37.65,
      "situacao": "Em andamento",
-     "valorPago": 147998.75
+     "valorPago": 147998.75,
+     "previsao": "2026-10-14"
     },
     {
      "mes": "2026-06",
      "medicao": 78.57,
      "situacao": "Em andamento",
-     "valorPago": 308891.77
+     "valorPago": 308891.77,
+     "previsao": "2026-10-14"
     },
     {
      "mes": "2026-07",
      "medicao": 83.38,
      "situacao": "Em andamento",
-     "valorPago": 327796.14
+     "valorPago": 327796.14,
+     "previsao": "2026-10-14"
     }
    ],
    "objeto": "Serviços de engenharia para contenção da encosta situada rua Francisco Rodrigues Silva, bairro Santo Antônio, Juiz de Fora - MG",
@@ -2153,6 +2658,14 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2025-11-14",
+   "prorrogacaoDias": 334,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 81.0,
+    "diferenca": -2.4
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2163,25 +2676,29 @@
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-02-17"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-02-17"
     },
     {
      "mes": "2026-06",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-02-17"
     },
     {
      "mes": "2026-07",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-02-17"
     }
    ],
    "objeto": "Elaboração dos projetos básico e executivo de engenharia, bem como a execução das obras de contenção de encosta na rua Ouro Fino, no bairro Bonfim",
@@ -2197,6 +2714,14 @@
    "mesesSemAndar": 4,
    "paradaDetectada": true,
    "atrasada": false,
+   "previsaoOriginal": "2027-02-17",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 32.1,
+    "diferenca": 32.1
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2207,25 +2732,29 @@
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2026-06",
      "medicao": 72.82,
      "situacao": "Em andamento",
-     "valorPago": 168001.49
+     "valorPago": 168001.49,
+     "previsao": "2027-06-23"
     },
     {
      "mes": "2026-07",
      "medicao": 73.17,
      "situacao": "Em andamento",
-     "valorPago": 168816.83
+     "valorPago": 168816.83,
+     "previsao": "2027-06-23"
     }
    ],
    "objeto": "Contratação de empresa especializada para prestação de serviços de Pavimentação Asfáltica rua Simão Gabriel Sffeir, Borboleta. SO",
@@ -2241,6 +2770,14 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2027-06-23",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 11.9,
+    "diferenca": -61.3
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Borboleta",
    "abrangencia": "unico"
   },
@@ -2251,67 +2788,78 @@
      "mes": "2025-08",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-02-21"
     },
     {
      "mes": "2025-09",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-02-21"
     },
     {
      "mes": "2025-10",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-02-21"
     },
     {
      "mes": "2025-11",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-02-21"
     },
     {
      "mes": "2026-01",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-02-21"
     },
     {
      "mes": "2026-02",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-05-21"
     },
     {
      "mes": "2026-03",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-05-21"
     },
     {
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-11-21"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-11-21"
     },
     {
      "mes": "2026-06",
      "medicao": 97.33,
      "situacao": "Em andamento",
-     "valorPago": 213737.09
+     "valorPago": 213737.09,
+     "previsao": "2026-11-21"
     },
     {
      "mes": "2026-07",
      "medicao": 99.11,
      "situacao": "Em andamento",
-     "valorPago": 217642.42
+     "valorPago": 217642.42,
+     "previsao": "2026-11-21"
     }
    ],
    "objeto": "PAVIMENTAÇÃO ASFÁLTICA NA RUA BARÃO DE SÃO MARCELINO",
@@ -2327,6 +2875,14 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2026-02-21",
+   "prorrogacaoDias": 273,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 25.2,
+    "diferenca": -73.9
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2337,67 +2893,78 @@
      "mes": "2025-08",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-02-13"
     },
     {
      "mes": "2025-09",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-02-13"
     },
     {
      "mes": "2025-10",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-02-13"
     },
     {
      "mes": "2025-11",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-02-13"
     },
     {
      "mes": "2026-01",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-02-13"
     },
     {
      "mes": "2026-02",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-05-13"
     },
     {
      "mes": "2026-03",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-05-13"
     },
     {
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-11-13"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-11-13"
     },
     {
      "mes": "2026-06",
      "medicao": 96.9,
      "situacao": "Em andamento",
-     "valorPago": 192736.54
+     "valorPago": 192736.54,
+     "previsao": "2026-11-13"
     },
     {
      "mes": "2026-07",
      "medicao": 99.58,
      "situacao": "Em andamento",
-     "valorPago": 198069.18
+     "valorPago": 198069.18,
+     "previsao": "2026-11-13"
     }
    ],
    "objeto": "PAVIMENTAÇÃO ASFÁLTICA NA RUA PAULA LIMA",
@@ -2413,6 +2980,14 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2026-02-13",
+   "prorrogacaoDias": 273,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 64.8,
+    "diferenca": -34.8
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Paula Lima",
    "abrangencia": "unico"
   },
@@ -2423,67 +2998,78 @@
      "mes": "2025-08",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-21"
     },
     {
      "mes": "2025-09",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-21"
     },
     {
      "mes": "2025-10",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-02-21"
     },
     {
      "mes": "2025-11",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-02-21"
     },
     {
      "mes": "2026-01",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-05-21"
     },
     {
      "mes": "2026-02",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-05-21"
     },
     {
      "mes": "2026-03",
      "medicao": null,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-05-21"
     },
     {
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-11-21"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-11-21"
     },
     {
      "mes": "2026-06",
      "medicao": 94.87,
      "situacao": "Em andamento",
-     "valorPago": 183144.61
+     "valorPago": 183144.61,
+     "previsao": "2026-11-21"
     },
     {
      "mes": "2026-07",
      "medicao": 95.98,
      "situacao": "Em andamento",
-     "valorPago": 185274.25
+     "valorPago": 185274.25,
+     "previsao": "2026-11-21"
     }
    ],
    "objeto": "PAVIMENTAÇÃO ASFÁLTICA NA RUA DOUTOR ROMUALDO,",
@@ -2499,6 +3085,14 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2025-11-21",
+   "prorrogacaoDias": 365,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 30.2,
+    "diferenca": -65.8
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   }
@@ -2511,7 +3105,8 @@
      "mes": "2025-05",
      "medicao": null,
      "situacao": "",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "-"
     }
    ],
    "objeto": "Serviços complementares de pavimentação em vias do município",
@@ -2527,6 +3122,11 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": true,
+   "previsaoOriginal": "-",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": null,
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2537,31 +3137,36 @@
      "mes": "2025-02",
      "medicao": 91.0,
      "situacao": "Em andamento",
-     "valorPago": 290591.98
+     "valorPago": 290591.98,
+     "previsao": "2025-07-31"
     },
     {
      "mes": "2025-03",
      "medicao": 90.81,
      "situacao": "Em andamento",
-     "valorPago": 290591.98
+     "valorPago": 290591.98,
+     "previsao": "2025-06-24"
     },
     {
      "mes": "2025-04",
      "medicao": 85.69,
      "situacao": "Em andamento",
-     "valorPago": 317735.2
+     "valorPago": 317735.2,
+     "previsao": "2025-06-24"
     },
     {
      "mes": "2025-05",
      "medicao": 85.69,
      "situacao": "Em andamento",
-     "valorPago": 317735.2
+     "valorPago": 317735.2,
+     "previsao": "2025-06-24"
     },
     {
      "mes": "2025-06",
      "medicao": 99.39,
      "situacao": "Encerrada",
-     "valorPago": 368526.22
+     "valorPago": 368526.22,
+     "previsao": "2025-06-24"
     }
    ],
    "objeto": "Modernização de Quadra Esportiva no Município de Juiz de Fora - Praça Francisco Bellei (bairro Jardim do Sol)",
@@ -2577,6 +3182,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": true,
+   "previsaoOriginal": "2025-07-31",
+   "prorrogacaoDias": -37,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 0.6
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Jardim do Sol",
    "abrangencia": "unico"
   },
@@ -2587,25 +3200,29 @@
      "mes": "2025-02",
      "medicao": 95.24,
      "situacao": "Em andamento",
-     "valorPago": 14217165.43
+     "valorPago": 14217165.43,
+     "previsao": "2025-08-01"
     },
     {
      "mes": "2025-03",
      "medicao": 97.46,
      "situacao": "Em andamento",
-     "valorPago": 14549150.35
+     "valorPago": 14549150.35,
+     "previsao": "2025-08-01"
     },
     {
      "mes": "2025-04",
      "medicao": 99.03,
      "situacao": "Em andamento",
-     "valorPago": 14783353.36
+     "valorPago": 14783353.36,
+     "previsao": "2025-08-01"
     },
     {
      "mes": "2025-05",
      "medicao": 97.43,
      "situacao": "Encerrada",
-     "valorPago": 14989689.01
+     "valorPago": 14989689.01,
+     "previsao": "2025-08-01"
     }
    ],
    "objeto": "Drenagem da Rua Cesário Alvim",
@@ -2621,6 +3238,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": true,
+   "previsaoOriginal": "2025-08-01",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 2.6
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2631,31 +3256,36 @@
      "mes": "2025-02",
      "medicao": 88.94,
      "situacao": "Em andamento",
-     "valorPago": 13167585.57
+     "valorPago": 13167585.57,
+     "previsao": "2025-08-02"
     },
     {
      "mes": "2025-03",
      "medicao": 88.94,
      "situacao": "Em andamento",
-     "valorPago": 13167585.57
+     "valorPago": 13167585.57,
+     "previsao": "2025-08-02"
     },
     {
      "mes": "2025-04",
      "medicao": 88.94,
      "situacao": "Em andamento",
-     "valorPago": 13167585.57
+     "valorPago": 13167585.57,
+     "previsao": "2025-08-02"
     },
     {
      "mes": "2025-05",
      "medicao": 96.7,
      "situacao": "Em andamento",
-     "valorPago": 14316557.76
+     "valorPago": 14316557.76,
+     "previsao": "2025-08-02"
     },
     {
      "mes": "2025-06",
      "medicao": 100.0,
      "situacao": "Encerrada",
-     "valorPago": 14805034.46
+     "valorPago": 14805034.46,
+     "previsao": "2025-08-02"
     }
    ],
    "objeto": "Reforma do Mercado Municipal",
@@ -2671,6 +3301,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2025-08-02",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 0.0
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2681,43 +3319,50 @@
      "mes": "2025-02",
      "medicao": 73.39,
      "situacao": "Em andamento",
-     "valorPago": 2548133.21
+     "valorPago": 2548133.21,
+     "previsao": "2025-10-02"
     },
     {
      "mes": "2025-03",
      "medicao": 76.89,
      "situacao": "Em andamento",
-     "valorPago": 2669587.81
+     "valorPago": 2669587.81,
+     "previsao": "2025-10-02"
     },
     {
      "mes": "2025-04",
      "medicao": 76.89,
      "situacao": "Em andamento",
-     "valorPago": 2669587.81
+     "valorPago": 2669587.81,
+     "previsao": "2025-10-02"
     },
     {
      "mes": "2025-05",
      "medicao": 78.83,
      "situacao": "Em andamento",
-     "valorPago": 2737033.84
+     "valorPago": 2737033.84,
+     "previsao": "2025-10-02"
     },
     {
      "mes": "2025-06",
      "medicao": 68.75,
      "situacao": "Em andamento",
-     "valorPago": 2387083.79
+     "valorPago": 2387083.79,
+     "previsao": "2025-10-02"
     },
     {
      "mes": "2025-07",
      "medicao": 68.75,
      "situacao": "Em andamento",
-     "valorPago": 2387083.79
+     "valorPago": 2387083.79,
+     "previsao": "2025-10-02"
     },
     {
      "mes": "2025-08",
      "medicao": 72.94,
      "situacao": "Paralisada",
-     "valorPago": 2532323.2
+     "valorPago": 2532323.2,
+     "previsao": "2025-10-02"
     }
    ],
    "objeto": "Construção da UBS Manoel Honório",
@@ -2733,6 +3378,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": true,
+   "previsaoOriginal": "2025-10-02",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 27.1
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Manoel Honório",
    "abrangencia": "unico"
   },
@@ -2743,7 +3396,8 @@
      "mes": "2025-03",
      "medicao": 31.0,
      "situacao": "Em andamento",
-     "valorPago": 660415.75
+     "valorPago": 660415.75,
+     "previsao": "2025-08-08"
     }
    ],
    "objeto": "Reforma da Praça do Riachuelo",
@@ -2759,6 +3413,14 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": true,
+   "previsaoOriginal": "2025-08-08",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 69.0
+   },
+   "abaixoDoRitmo": true,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2769,31 +3431,36 @@
      "mes": "2025-02",
      "medicao": 48.44,
      "situacao": "Em andamento",
-     "valorPago": 34243.81
+     "valorPago": 34243.81,
+     "previsao": "2025-07-31"
     },
     {
      "mes": "2025-03",
      "medicao": 48.44,
      "situacao": "Em andamento",
-     "valorPago": 34243.81
+     "valorPago": 34243.81,
+     "previsao": "2025-07-31"
     },
     {
      "mes": "2025-04",
      "medicao": 65.6,
      "situacao": "Em andamento",
-     "valorPago": 34243.81
+     "valorPago": 34243.81,
+     "previsao": "2025-07-31"
     },
     {
      "mes": "2025-05",
      "medicao": 65.6,
      "situacao": "Em andamento",
-     "valorPago": 34243.81
+     "valorPago": 34243.81,
+     "previsao": "2025-07-31"
     },
     {
      "mes": "2025-06",
      "medicao": 98.52,
      "situacao": "Encerrada",
-     "valorPago": 522481.93
+     "valorPago": 522481.93,
+     "previsao": "2025-07-31"
     }
    ],
    "objeto": "Reforma de Praças no Município de Juiz de Fora/ MG - Praças do Carlos Chagas e de Benfica",
@@ -2809,6 +3476,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": true,
+   "previsaoOriginal": "2025-07-31",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 1.5
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "varios"
   },
@@ -2819,91 +3494,106 @@
      "mes": "2025-02",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-01-16"
     },
     {
      "mes": "2025-03",
      "medicao": 4.48,
      "situacao": "Em andamento",
-     "valorPago": 554564.12
+     "valorPago": 554564.12,
+     "previsao": "2026-01-16"
     },
     {
      "mes": "2025-04",
      "medicao": 6.73,
      "situacao": "Em andamento",
-     "valorPago": 833660.23
+     "valorPago": 833660.23,
+     "previsao": "2026-01-16"
     },
     {
      "mes": "2025-05",
      "medicao": 19.14,
      "situacao": "Em andamento",
-     "valorPago": 2428546.01
+     "valorPago": 2428546.01,
+     "previsao": "2026-01-16"
     },
     {
      "mes": "2025-06",
      "medicao": 29.63,
      "situacao": "Em andamento",
-     "valorPago": 3555489.49
+     "valorPago": 3555489.49,
+     "previsao": "2026-01-16"
     },
     {
      "mes": "2025-07",
      "medicao": 37.96,
      "situacao": "Em andamento",
-     "valorPago": 4555673.81
+     "valorPago": 4555673.81,
+     "previsao": "2026-01-16"
     },
     {
      "mes": "2025-08",
      "medicao": 53.34,
      "situacao": "Em andamento",
-     "valorPago": 6400270.29
+     "valorPago": 6400270.29,
+     "previsao": "2026-01-16"
     },
     {
      "mes": "2025-09",
      "medicao": 67.86,
      "situacao": "Em andamento",
-     "valorPago": 8143494.68
+     "valorPago": 8143494.68,
+     "previsao": "2026-01-16"
     },
     {
      "mes": "2025-10",
      "medicao": 81.16,
      "situacao": "Em andamento",
-     "valorPago": 9739516.27
+     "valorPago": 9739516.27,
+     "previsao": "2026-01-16"
     },
     {
      "mes": "2025-11",
      "medicao": 77.13,
      "situacao": "Em andamento",
-     "valorPago": 11342019.7
+     "valorPago": 11342019.7,
+     "previsao": "2026-01-16"
     },
     {
      "mes": "2026-01",
      "medicao": 97.68,
      "situacao": "Em andamento",
-     "valorPago": 14363952.93
+     "valorPago": 14363952.93,
+     "previsao": "2026-01-16"
     },
     {
      "mes": "2026-02",
      "medicao": 6.74,
      "situacao": "Em andamento",
-     "valorPago": 808710.28
+     "valorPago": 808710.28,
+     "previsao": "2027-01-16"
     },
     {
      "mes": "2026-03",
      "medicao": 6.74,
      "situacao": "Em andamento",
-     "valorPago": 808710.28
+     "valorPago": 808710.28,
+     "previsao": "2027-01-16"
     },
     {
      "mes": "2026-04",
      "medicao": 26.73,
      "situacao": "Em andamento",
-     "valorPago": 3399131.64
+     "valorPago": 3399131.64,
+     "previsao": "2027-01-16"
     },
     {
      "mes": "2026-05",
      "medicao": 33.35,
      "situacao": "Em andamento",
-     "valorPago": 4242416.59
+     "valorPago": 4242416.59,
+     "previsao": "2027-01-16"
     }
    ],
    "objeto": "Remodelação e Extensão de Rede de Drenagem (contínuo)",
@@ -2919,6 +3609,14 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2026-01-16",
+   "prorrogacaoDias": 365,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 53.6,
+    "diferenca": 20.2
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2929,31 +3627,36 @@
      "mes": "2025-02",
      "medicao": 86.0,
      "situacao": "Em andamento",
-     "valorPago": 913388.74
+     "valorPago": 913388.74,
+     "previsao": "2025-07-01"
     },
     {
      "mes": "2025-03",
      "medicao": 88.0,
      "situacao": "Em andamento",
-     "valorPago": 942633.93
+     "valorPago": 942633.93,
+     "previsao": "2025-07-01"
     },
     {
      "mes": "2025-04",
      "medicao": 95.16,
      "situacao": "Em andamento",
-     "valorPago": 1179382.38
+     "valorPago": 1179382.38,
+     "previsao": "2025-07-01"
     },
     {
      "mes": "2025-05",
      "medicao": 95.16,
      "situacao": "Em andamento",
-     "valorPago": 1179382.38
+     "valorPago": 1179382.38,
+     "previsao": "2025-07-01"
     },
     {
      "mes": "2025-06",
      "medicao": 99.1,
      "situacao": "Encerrada",
-     "valorPago": 1228197.49
+     "valorPago": 1228197.49,
+     "previsao": "2025-07-01"
     }
    ],
    "objeto": "Reforma da UBS Linhares",
@@ -2969,6 +3672,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": true,
+   "previsaoOriginal": "2025-07-01",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 0.9
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Linhares",
    "abrangencia": "unico"
   },
@@ -2979,31 +3690,36 @@
      "mes": "2025-02",
      "medicao": 40.26,
      "situacao": "Em andamento",
-     "valorPago": 258366.52
+     "valorPago": 258366.52,
+     "previsao": "2025-08-14"
     },
     {
      "mes": "2025-03",
      "medicao": 40.26,
      "situacao": "Em andamento",
-     "valorPago": 258366.52
+     "valorPago": 258366.52,
+     "previsao": "2025-08-14"
     },
     {
      "mes": "2025-04",
      "medicao": 40.26,
      "situacao": "Em andamento",
-     "valorPago": 258366.52
+     "valorPago": 258366.52,
+     "previsao": "2025-08-14"
     },
     {
      "mes": "2025-05",
      "medicao": 32.52,
      "situacao": "Em andamento",
-     "valorPago": 258366.52
+     "valorPago": 258366.52,
+     "previsao": "2025-08-14"
     },
     {
      "mes": "2025-06",
      "medicao": 100.0,
      "situacao": "Encerrada",
-     "valorPago": 794417.03
+     "valorPago": 794417.03,
+     "previsao": "2025-08-14"
     }
    ],
    "objeto": "Reforma da UBS São Pedro",
@@ -3019,6 +3735,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2025-08-14",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 0.0
+   },
+   "abaixoDoRitmo": false,
    "bairro": "São Pedro",
    "abrangencia": "unico"
   },
@@ -3029,31 +3753,36 @@
      "mes": "2025-02",
      "medicao": 56.65,
      "situacao": "Em andamento",
-     "valorPago": 302397.65
+     "valorPago": 302397.65,
+     "previsao": "2025-08-15"
     },
     {
      "mes": "2025-03",
      "medicao": 58.26,
      "situacao": "Em andamento",
-     "valorPago": 311041.94
+     "valorPago": 311041.94,
+     "previsao": "2025-08-15"
     },
     {
      "mes": "2025-04",
      "medicao": 63.5,
      "situacao": "Em andamento",
-     "valorPago": 338965.45
+     "valorPago": 338965.45,
+     "previsao": "2025-08-15"
     },
     {
      "mes": "2025-05",
      "medicao": 64.92,
      "situacao": "Em andamento",
-     "valorPago": 364075.64
+     "valorPago": 364075.64,
+     "previsao": "2025-08-15"
     },
     {
      "mes": "2025-06",
      "medicao": 73.91,
      "situacao": "Em andamento",
-     "valorPago": 409422.55
+     "valorPago": 409422.55,
+     "previsao": "2025-08-15"
     }
    ],
    "objeto": "Reforma da UBS Milho Branco",
@@ -3069,6 +3798,14 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": true,
+   "previsaoOriginal": "2025-08-15",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 26.1
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Milho Branco",
    "abrangencia": "unico"
   },
@@ -3079,19 +3816,22 @@
      "mes": "2025-02",
      "medicao": null,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-04-28"
     },
     {
      "mes": "2025-03",
      "medicao": 92.98,
      "situacao": "Em andamento",
-     "valorPago": 276245.68
+     "valorPago": 276245.68,
+     "previsao": "2025-04-28"
     },
     {
      "mes": "2025-04",
      "medicao": 100.0,
      "situacao": "Encerrado",
-     "valorPago": 297117.07
+     "valorPago": 297117.07,
+     "previsao": "2025-04-28"
     }
    ],
    "objeto": "Obras de Reforma dos Viveiros dos Cisnes e Depósito do Museu Mariano Procópio",
@@ -3107,6 +3847,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2025-04-28",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 0.0
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Mariano Procópio",
    "abrangencia": "unico"
   },
@@ -3117,31 +3865,36 @@
      "mes": "2025-02",
      "medicao": 68.63,
      "situacao": "Em andamento",
-     "valorPago": 263956.2
+     "valorPago": 263956.2,
+     "previsao": "2025-08-26"
     },
     {
      "mes": "2025-03",
      "medicao": 68.63,
      "situacao": "Em andamento",
-     "valorPago": 263956.2
+     "valorPago": 263956.2,
+     "previsao": "2025-08-26"
     },
     {
      "mes": "2025-04",
      "medicao": 73.81,
      "situacao": "Em andamento",
-     "valorPago": 283853.86
+     "valorPago": 283853.86,
+     "previsao": "2025-08-26"
     },
     {
      "mes": "2025-05",
      "medicao": 72.66,
      "situacao": "Em andamento",
-     "valorPago": 300266.6
+     "valorPago": 300266.6,
+     "previsao": "2025-08-26"
     },
     {
      "mes": "2025-06",
      "medicao": 83.95,
      "situacao": "Em andamento",
-     "valorPago": 346952.33
+     "valorPago": 346952.33,
+     "previsao": "2025-08-26"
     }
    ],
    "objeto": "Construção do prédio de apoio aos funcionários do Museu Mariano Procópio",
@@ -3157,6 +3910,14 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": true,
+   "previsaoOriginal": "2025-08-26",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 16.0
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Mariano Procópio",
    "abrangencia": "unico"
   },
@@ -3167,25 +3928,29 @@
      "mes": "2025-02",
      "medicao": 7.86,
      "situacao": "Em andamento",
-     "valorPago": 654970.78
+     "valorPago": 654970.78,
+     "previsao": "2025-07-06"
     },
     {
      "mes": "2025-03",
      "medicao": 28.36,
      "situacao": "Em andamento",
-     "valorPago": 2363507.34
+     "valorPago": 2363507.34,
+     "previsao": "2025-07-06"
     },
     {
      "mes": "2025-04",
      "medicao": 58.68,
      "situacao": "Em andamento",
-     "valorPago": 4890686.32
+     "valorPago": 4890686.32,
+     "previsao": "2025-07-06"
     },
     {
      "mes": "2025-05",
      "medicao": 84.81,
      "situacao": "Encerrada",
-     "valorPago": 7069276.88
+     "valorPago": 7069276.88,
+     "previsao": "2025-07-06"
     }
    ],
    "objeto": "Pavimentação asfáltica em vias do Município",
@@ -3201,6 +3966,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": true,
+   "previsaoOriginal": "2025-07-06",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 15.2
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -3211,61 +3984,71 @@
      "mes": "2025-03",
      "medicao": 0.0,
      "situacao": "Não inciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-04",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-05",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-06",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-07",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-08",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-09",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-10",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2025-11",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-01",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-06-14"
     }
    ],
    "objeto": "Contenção da Encosta - Rua Stelina de Jesus",
@@ -3281,6 +4064,14 @@
    "mesesSemAndar": 4,
    "paradaDetectada": true,
    "atrasada": true,
+   "previsaoOriginal": "2025-11-14",
+   "prorrogacaoDias": 212,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 100.0
+   },
+   "abaixoDoRitmo": true,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -3291,61 +4082,71 @@
      "mes": "2025-03",
      "medicao": 0.0,
      "situacao": "Não inciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-04",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-05",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-06",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-07",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-08",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-09",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-10",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2025-11",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-01",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-06-14"
     }
    ],
    "objeto": "Contenção da Encosta - Rua Augusto Vicente Vieira",
@@ -3361,6 +4162,14 @@
    "mesesSemAndar": 4,
    "paradaDetectada": true,
    "atrasada": true,
+   "previsaoOriginal": "2025-11-14",
+   "prorrogacaoDias": 212,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 100.0
+   },
+   "abaixoDoRitmo": true,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -3371,91 +4180,106 @@
      "mes": "2025-03",
      "medicao": 0.0,
      "situacao": "Não inciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-04",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-05",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-06",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-07",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-08",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-09",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-11-14"
     },
     {
      "mes": "2025-10",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2025-11",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-01",
      "medicao": 44.71,
      "situacao": "Em andamento",
-     "valorPago": 301749.69
+     "valorPago": 301749.69,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-02",
      "medicao": 70.69,
      "situacao": "Paralisada",
-     "valorPago": 477113.78
+     "valorPago": 477113.78,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-03",
      "medicao": 70.69,
      "situacao": "Paralisada",
-     "valorPago": 477113.78
+     "valorPago": 477113.78,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-04",
      "medicao": 70.69,
      "situacao": "Paralisada",
-     "valorPago": 477113.78
+     "valorPago": 477113.78,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-05",
      "medicao": 70.69,
      "situacao": "Paralisada",
-     "valorPago": 477113.78
+     "valorPago": 477113.78,
+     "previsao": "2026-06-14"
     },
     {
      "mes": "2026-06",
      "medicao": 70.69,
      "situacao": "Concluída",
-     "valorPago": 477113.78
+     "valorPago": 477113.78,
+     "previsao": "2026-06-14"
     }
    ],
    "objeto": "Serviços de engenharia para construção de contenção da encosta situada na rua João Luzia no bairro Linhares, Juiz de Fora – MG",
@@ -3471,6 +4295,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2025-11-14",
+   "prorrogacaoDias": 212,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 29.3
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Linhares",
    "abrangencia": "unico"
   },
@@ -3481,49 +4313,57 @@
      "mes": "2025-04",
      "medicao": 1.44,
      "situacao": "Em andamento",
-     "valorPago": 30792.19
+     "valorPago": 30792.19,
+     "previsao": "2025-11-13"
     },
     {
      "mes": "2025-05",
      "medicao": 6.15,
      "situacao": "Em andamento",
-     "valorPago": 131952.95
+     "valorPago": 131952.95,
+     "previsao": "2025-11-13"
     },
     {
      "mes": "2025-06",
      "medicao": 18.42,
      "situacao": "Em andamento",
-     "valorPago": 395105.31
+     "valorPago": 395105.31,
+     "previsao": "2025-11-13"
     },
     {
      "mes": "2025-07",
      "medicao": 34.63,
      "situacao": "Em andamento",
-     "valorPago": 742818.17
+     "valorPago": 742818.17,
+     "previsao": "2025-11-13"
     },
     {
      "mes": "2025-08",
      "medicao": 68.16,
      "situacao": "Em andamento",
-     "valorPago": 1461801.06
+     "valorPago": 1461801.06,
+     "previsao": "2025-11-13"
     },
     {
      "mes": "2025-09",
      "medicao": 83.26,
      "situacao": "Em andamento",
-     "valorPago": 1785829.45
+     "valorPago": 1785829.45,
+     "previsao": "2025-11-13"
     },
     {
      "mes": "2025-10",
      "medicao": 91.3,
      "situacao": "Em andamento",
-     "valorPago": 1958094.44
+     "valorPago": 1958094.44,
+     "previsao": "2025-11-13"
     },
     {
      "mes": "2025-11",
      "medicao": 97.51,
      "situacao": "Em andamento",
-     "valorPago": 2345410.01
+     "valorPago": 2345410.01,
+     "previsao": "2026-02-12"
     }
    ],
    "objeto": "Contenção encosta Grajaú",
@@ -3539,6 +4379,14 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": true,
+   "previsaoOriginal": "2025-11-13",
+   "prorrogacaoDias": 91,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 2.5
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Grajaú",
    "abrangencia": "unico"
   },
@@ -3549,43 +4397,50 @@
      "mes": "2025-02",
      "medicao": 68.83,
      "situacao": "Paralisada",
-     "valorPago": 946522.9
+     "valorPago": 946522.9,
+     "previsao": null
     },
     {
      "mes": "2025-03",
      "medicao": 68.83,
      "situacao": "Paralisada",
-     "valorPago": 946522.9
+     "valorPago": 946522.9,
+     "previsao": null
     },
     {
      "mes": "2025-05",
      "medicao": 68.83,
      "situacao": "Paralisada",
-     "valorPago": 946522.9
+     "valorPago": 946522.9,
+     "previsao": null
     },
     {
      "mes": "2025-06",
      "medicao": 12.84,
      "situacao": "Em andamento",
-     "valorPago": 113811.13
+     "valorPago": 113811.13,
+     "previsao": "2025-09-18"
     },
     {
      "mes": "2025-07",
      "medicao": 12.84,
      "situacao": "Em andamento",
-     "valorPago": 113811.13
+     "valorPago": 113811.13,
+     "previsao": "2025-09-18"
     },
     {
      "mes": "2025-08",
      "medicao": 15.24,
      "situacao": "Paralisada",
-     "valorPago": 135116.58
+     "valorPago": 135116.58,
+     "previsao": "2025-09-18"
     },
     {
      "mes": "2025-09",
      "medicao": 15.24,
      "situacao": "Paralisada",
-     "valorPago": 135116.58
+     "valorPago": 135116.58,
+     "previsao": "2025-09-18"
     }
    ],
    "objeto": "Construção da EMEI Igrejinha",
@@ -3601,6 +4456,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": true,
+   "previsaoOriginal": "2025-09-18",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 84.8
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -3611,73 +4474,85 @@
      "mes": "2025-05",
      "medicao": 6.25,
      "situacao": "Em andamento",
-     "valorPago": 306617.65
+     "valorPago": 306617.65,
+     "previsao": "2026-02-25"
     },
     {
      "mes": "2025-06",
      "medicao": 18.24,
      "situacao": "Em andamento",
-     "valorPago": 894886.9
+     "valorPago": 894886.9,
+     "previsao": "2026-02-25"
     },
     {
      "mes": "2025-07",
      "medicao": 18.24,
      "situacao": "Em andamento",
-     "valorPago": 894886.9
+     "valorPago": 894886.9,
+     "previsao": "2026-02-25"
     },
     {
      "mes": "2025-08",
      "medicao": 33.45,
      "situacao": "Em andamento",
-     "valorPago": 1641028.0
+     "valorPago": 1641028.0,
+     "previsao": "2026-02-25"
     },
     {
      "mes": "2025-09",
      "medicao": 41.07,
      "situacao": "Em andamento",
-     "valorPago": 2014815.26
+     "valorPago": 2014815.26,
+     "previsao": "2026-02-25"
     },
     {
      "mes": "2025-10",
      "medicao": 41.07,
      "situacao": "Em andamento",
-     "valorPago": 2014815.26
+     "valorPago": 2014815.26,
+     "previsao": "2026-02-25"
     },
     {
      "mes": "2025-11",
      "medicao": 60.03,
      "situacao": "Em andamento",
-     "valorPago": 2945006.45
+     "valorPago": 2945006.45,
+     "previsao": "2026-02-25"
     },
     {
      "mes": "2026-01",
      "medicao": 60.03,
      "situacao": "Em andamento",
-     "valorPago": 2945006.45
+     "valorPago": 2945006.45,
+     "previsao": "2026-02-25"
     },
     {
      "mes": "2026-02",
      "medicao": 80.42,
      "situacao": "Em andamento",
-     "valorPago": 3945006.45
+     "valorPago": 3945006.45,
+     "previsao": "2026-02-25"
     },
     {
      "mes": "2026-03",
      "medicao": 80.42,
      "situacao": "Em andamento",
-     "valorPago": 3945006.45
+     "valorPago": 3945006.45,
+     "previsao": "2026-02-25"
     },
     {
      "mes": "2026-04",
      "medicao": 87.77,
      "situacao": "Em andamento",
-     "valorPago": 4891040.31
+     "valorPago": 4891040.31,
+     "previsao": "2026-02-25"
     },
     {
      "mes": "2026-05",
      "medicao": 100.0,
      "situacao": "Concluída",
-     "valorPago": 5572386.81
+     "valorPago": 5572386.81,
+     "previsao": "2026-06-25"
     }
    ],
    "objeto": "Requalificação do espaço esportivo do campo do Cerâmica",
@@ -3693,6 +4568,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2026-02-25",
+   "prorrogacaoDias": 120,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 0.0
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Cerâmica",
    "abrangencia": "unico"
   },
@@ -3703,61 +4586,71 @@
      "mes": "2025-03",
      "medicao": 0.0,
      "situacao": "Não inciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-04",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-05",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": null
     },
     {
      "mes": "2025-06",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-06-20"
     },
     {
      "mes": "2025-07",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-06-20"
     },
     {
      "mes": "2025-08",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-06-20"
     },
     {
      "mes": "2025-09",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-06-20"
     },
     {
      "mes": "2025-10",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-06-20"
     },
     {
      "mes": "2025-11",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-06-20"
     },
     {
      "mes": "2026-01",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-06-20"
     }
    ],
    "objeto": "Contenção da Encosta - Rua Maria Florice",
@@ -3773,6 +4666,14 @@
    "mesesSemAndar": 4,
    "paradaDetectada": true,
    "atrasada": true,
+   "previsaoOriginal": "2026-06-20",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 100.0
+   },
+   "abaixoDoRitmo": true,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -3783,73 +4684,85 @@
      "mes": "2025-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-12-24"
     },
     {
      "mes": "2025-06",
      "medicao": 11.26,
      "situacao": "Em andamento",
-     "valorPago": 135199.58
+     "valorPago": 135199.58,
+     "previsao": "2025-12-24"
     },
     {
      "mes": "2025-07",
      "medicao": 25.38,
      "situacao": "",
-     "valorPago": 304751.51
+     "valorPago": 304751.51,
+     "previsao": "2025-12-24"
     },
     {
      "mes": "2025-08",
      "medicao": 46.64,
      "situacao": "Em andamento",
-     "valorPago": 560048.65
+     "valorPago": 560048.65,
+     "previsao": "2025-12-24"
     },
     {
      "mes": "2025-09",
      "medicao": 57.17,
      "situacao": "Em andamento",
-     "valorPago": 686547.24
+     "valorPago": 686547.24,
+     "previsao": "2025-12-24"
     },
     {
      "mes": "2025-10",
      "medicao": 82.12,
      "situacao": "Em andamento",
-     "valorPago": 986141.0
+     "valorPago": 986141.0,
+     "previsao": "2025-12-24"
     },
     {
      "mes": "2025-11",
      "medicao": 82.12,
      "situacao": "Em andamento",
-     "valorPago": 986141.0
+     "valorPago": 986141.0,
+     "previsao": "2025-12-24"
     },
     {
      "mes": "2026-01",
      "medicao": 82.12,
      "situacao": "Em andamento",
-     "valorPago": 986141.0
+     "valorPago": 986141.0,
+     "previsao": "2025-12-24"
     },
     {
      "mes": "2026-02",
      "medicao": 82.12,
      "situacao": "Em andamento",
-     "valorPago": 986141.0
+     "valorPago": 986141.0,
+     "previsao": "2025-12-24"
     },
     {
      "mes": "2026-03",
      "medicao": 82.12,
      "situacao": "Em andamento",
-     "valorPago": 986141.0
+     "valorPago": 986141.0,
+     "previsao": "2025-12-24"
     },
     {
      "mes": "2026-04",
      "medicao": 82.12,
      "situacao": "Em andamento",
-     "valorPago": 986141.0
+     "valorPago": 986141.0,
+     "previsao": "2025-12-24"
     },
     {
      "mes": "2026-05",
      "medicao": 82.12,
      "situacao": "Em andamento",
-     "valorPago": 986141.0
+     "valorPago": 986141.0,
+     "previsao": "2025-12-24"
     }
    ],
    "objeto": "Construção Espaço Esportivo no Bairro Amazônia",
@@ -3865,6 +4778,14 @@
    "mesesSemAndar": 7,
    "paradaDetectada": true,
    "atrasada": true,
+   "previsaoOriginal": "2025-12-24",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 17.9
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Amazônia",
    "abrangencia": "unico"
   },
@@ -3875,49 +4796,57 @@
      "mes": "2025-09",
      "medicao": 2.67,
      "situacao": "Em andamento",
-     "valorPago": 80044.88
+     "valorPago": 80044.88,
+     "previsao": "2026-05-26"
     },
     {
      "mes": "2025-10",
      "medicao": 10.96,
      "situacao": "Em andamento",
-     "valorPago": 328636.91
+     "valorPago": 328636.91,
+     "previsao": "2026-05-26"
     },
     {
      "mes": "2025-11",
      "medicao": 10.96,
      "situacao": "Em andamento",
-     "valorPago": 328636.91
+     "valorPago": 328636.91,
+     "previsao": "2026-05-26"
     },
     {
      "mes": "2026-01",
      "medicao": 18.37,
      "situacao": "Em andamento",
-     "valorPago": 550926.53
+     "valorPago": 550926.53,
+     "previsao": "2026-05-26"
     },
     {
      "mes": "2026-02",
      "medicao": 23.5,
      "situacao": "Em andamento",
-     "valorPago": 705048.53
+     "valorPago": 705048.53,
+     "previsao": "2026-05-26"
     },
     {
      "mes": "2026-03",
      "medicao": 23.5,
      "situacao": "Em andamento",
-     "valorPago": 705048.53
+     "valorPago": 705048.53,
+     "previsao": "2026-05-26"
     },
     {
      "mes": "2026-04",
      "medicao": 36.46,
      "situacao": "Em andamento",
-     "valorPago": 1093765.47
+     "valorPago": 1093765.47,
+     "previsao": "2026-05-26"
     },
     {
      "mes": "2026-05",
      "medicao": 36.46,
      "situacao": "Em andamento",
-     "valorPago": 1093765.47
+     "valorPago": 1093765.47,
+     "previsao": "2026-05-26"
     }
    ],
    "objeto": "Manutenção de escadarias em diversas vias do Município",
@@ -3933,6 +4862,14 @@
    "mesesSemAndar": 2,
    "paradaDetectada": false,
    "atrasada": true,
+   "previsaoOriginal": "2026-05-26",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 63.5
+   },
+   "abaixoDoRitmo": true,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -3943,43 +4880,50 @@
      "mes": "2025-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-02-13"
     },
     {
      "mes": "2025-06",
      "medicao": 26.78,
      "situacao": "Em andamento",
-     "valorPago": 329027.54
+     "valorPago": 329027.54,
+     "previsao": "2026-02-13"
     },
     {
      "mes": "2025-07",
      "medicao": 67.51,
      "situacao": "Em andamento",
-     "valorPago": 829422.6
+     "valorPago": 829422.6,
+     "previsao": "2026-02-13"
     },
     {
      "mes": "2025-08",
      "medicao": 96.34,
      "situacao": "Em andamento",
-     "valorPago": 1183536.9
+     "valorPago": 1183536.9,
+     "previsao": "2026-02-13"
     },
     {
      "mes": "2025-09",
      "medicao": 96.34,
      "situacao": "Em andamento",
-     "valorPago": 1183536.9
+     "valorPago": 1183536.9,
+     "previsao": "2026-02-13"
     },
     {
      "mes": "2025-10",
      "medicao": 96.34,
      "situacao": "Em andamento",
-     "valorPago": 1183536.9
+     "valorPago": 1183536.9,
+     "previsao": "2026-02-13"
     },
     {
      "mes": "2025-11",
      "medicao": 100.0,
      "situacao": "Encerrada",
-     "valorPago": 1429111.05
+     "valorPago": 1429111.05,
+     "previsao": "2026-02-13"
     }
    ],
    "objeto": "Reestruturação Viária do Moinho Zona Norte",
@@ -3995,6 +4939,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2026-02-13",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 0.0
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -4005,67 +4957,78 @@
      "mes": "2025-06",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-02-16"
     },
     {
      "mes": "2025-07",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-02-16"
     },
     {
      "mes": "2025-08",
      "medicao": 39.72,
      "situacao": "Em andamento",
-     "valorPago": 1184351.98
+     "valorPago": 1184351.98,
+     "previsao": "2026-02-16"
     },
     {
      "mes": "2025-09",
      "medicao": 69.7,
      "situacao": "Em andamento",
-     "valorPago": 2078543.22
+     "valorPago": 2078543.22,
+     "previsao": "2026-02-16"
     },
     {
      "mes": "2025-10",
      "medicao": 69.7,
      "situacao": "Em andamento",
-     "valorPago": 2078543.22
+     "valorPago": 2078543.22,
+     "previsao": "2026-02-16"
     },
     {
      "mes": "2025-11",
      "medicao": 69.7,
      "situacao": "Em andamento",
-     "valorPago": 2078543.22
+     "valorPago": 2078543.22,
+     "previsao": "2026-06-08"
     },
     {
      "mes": "2026-01",
      "medicao": 93.35,
      "situacao": "Em andamento",
-     "valorPago": 2783607.77
+     "valorPago": 2783607.77,
+     "previsao": "2026-06-08"
     },
     {
      "mes": "2026-02",
      "medicao": 93.35,
      "situacao": "Em andamento",
-     "valorPago": 2783607.77
+     "valorPago": 2783607.77,
+     "previsao": "2026-06-08"
     },
     {
      "mes": "2026-03",
      "medicao": 93.35,
      "situacao": "Em andamento",
-     "valorPago": 2783607.77
+     "valorPago": 2783607.77,
+     "previsao": "2026-06-08"
     },
     {
      "mes": "2026-04",
      "medicao": 93.35,
      "situacao": "Em andamento",
-     "valorPago": 2783607.77
+     "valorPago": 2783607.77,
+     "previsao": "2026-06-08"
     },
     {
      "mes": "2026-05",
      "medicao": 100.0,
      "situacao": "Concluída",
-     "valorPago": 2982058.18
+     "valorPago": 2982058.18,
+     "previsao": "2026-06-08"
     }
    ],
    "objeto": "Elaboração de projeto executivo e execução de obras de construção de ponte e contenção de talude no córrego do Bairro Carlos Chagas",
@@ -4081,6 +5044,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2026-02-16",
+   "prorrogacaoDias": 112,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 0.0
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Carlos Chagas",
    "abrangencia": "unico"
   },
@@ -4091,61 +5062,71 @@
      "mes": "2025-06",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 45267.22
+     "valorPago": 45267.22,
+     "previsao": "2026-01-11"
     },
     {
      "mes": "2025-07",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-01-11"
     },
     {
      "mes": "2025-08",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-01-11"
     },
     {
      "mes": "2025-09",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-01-11"
     },
     {
      "mes": "2025-10",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-01-11"
     },
     {
      "mes": "2025-11",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-01-11"
     },
     {
      "mes": "2026-01",
      "medicao": 25.92,
      "situacao": "Em andamento",
-     "valorPago": 126175.42
+     "valorPago": 126175.42,
+     "previsao": "2026-04-10"
     },
     {
      "mes": "2026-02",
      "medicao": 25.92,
      "situacao": "Em andamento",
-     "valorPago": 126175.42
+     "valorPago": 126175.42,
+     "previsao": "2026-04-10"
     },
     {
      "mes": "2026-03",
      "medicao": 25.92,
      "situacao": "Em andamento",
-     "valorPago": 126175.42
+     "valorPago": 126175.42,
+     "previsao": "2026-04-10"
     },
     {
      "mes": "2026-04",
      "medicao": 100.0,
      "situacao": "Finalizado",
-     "valorPago": 486769.41
+     "valorPago": 486769.41,
+     "previsao": "2026-07-10"
     }
    ],
    "objeto": "Execução de Cobertura na Quadra do Bairro Cidade do Sol",
@@ -4161,6 +5142,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2026-01-11",
+   "prorrogacaoDias": 180,
+   "prazoProrrogado": true,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 0.0
+   },
+   "abaixoDoRitmo": false,
    "bairro": "Cidade do Sol",
    "abrangencia": "unico"
   },
@@ -4171,13 +5160,15 @@
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-04-22"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2027-04-22"
     }
    ],
    "objeto": "Projeto e Execução de Drenagem e Esgotamento Sanitário bairro São Pedro - Fase 2",
@@ -4193,6 +5184,14 @@
    "mesesSemAndar": 2,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2027-04-22",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 27.4,
+    "diferenca": 27.4
+   },
+   "abaixoDoRitmo": false,
    "bairro": "São Pedro",
    "abrangencia": "unico"
   },
@@ -4203,13 +5202,15 @@
      "mes": "2026-04",
      "medicao": 0.0,
      "situacao": "Não iniciada",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-09-29"
     },
     {
      "mes": "2026-05",
      "medicao": 0.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2026-09-29"
     }
    ],
    "objeto": "Contratação de Empresa para Prestação de Serviços de Engenharia para troca de cobertura na Escola Municipal Reynaldo de Andrade",
@@ -4225,6 +5226,11 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": "2026-09-29",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": null,
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -4235,19 +5241,22 @@
      "mes": "2025-04",
      "medicao": 31.0,
      "situacao": "Em andamento",
-     "valorPago": 660415.75
+     "valorPago": 660415.75,
+     "previsao": "2025-08-08"
     },
     {
      "mes": "2025-05",
      "medicao": 31.0,
      "situacao": "Em andamento",
-     "valorPago": 0.0
+     "valorPago": 0.0,
+     "previsao": "2025-08-08"
     },
     {
      "mes": "2025-06",
      "medicao": 98.99,
      "situacao": "Encerrada",
-     "valorPago": 2134114.83
+     "valorPago": 2134114.83,
+     "previsao": "2025-08-08"
     }
    ],
    "objeto": "Reforma da Praça do Riachuelo",
@@ -4263,6 +5272,14 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": true,
+   "previsaoOriginal": "2025-08-08",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 1.0
+   },
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -4273,7 +5290,8 @@
      "mes": "2025-04",
      "medicao": 68.83,
      "situacao": "Paralisada",
-     "valorPago": 946522.9
+     "valorPago": 946522.9,
+     "previsao": null
     }
    ],
    "objeto": "Construção da EMEI Igrejinha",
@@ -4289,6 +5307,11 @@
    "mesesSemAndar": 0,
    "paradaDetectada": false,
    "atrasada": false,
+   "previsaoOriginal": null,
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": null,
+   "abaixoDoRitmo": false,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -4299,7 +5322,8 @@
      "mes": "2025-02",
      "medicao": 29.13,
      "situacao": "Em andamento",
-     "valorPago": 420238.2
+     "valorPago": 420238.2,
+     "previsao": "2025-08-08"
     }
    ],
    "objeto": "Reforma da Praça do Riachuelo",
@@ -4315,6 +5339,14 @@
    "mesesSemAndar": 1,
    "paradaDetectada": false,
    "atrasada": true,
+   "previsaoOriginal": "2025-08-08",
+   "prorrogacaoDias": 0,
+   "prazoProrrogado": false,
+   "ritmo": {
+    "tempoDecorridoPct": 100.0,
+    "diferenca": 70.9
+   },
+   "abaixoDoRitmo": true,
    "bairro": null,
    "abrangencia": "nao_identificado"
   }
