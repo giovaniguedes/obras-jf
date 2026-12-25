@@ -35,6 +35,8 @@
   "atrasadas": 0,
   "bairrosIdentificados": 19,
   "abaixoDoRitmo": 2,
+  "comPncp": 13,
+  "comLicitacao": 5,
   "prazosProrrogados": 12
  },
  "obras": [
@@ -91,6 +93,14 @@
     "diferenca": 5.6
    },
    "abaixoDoRitmo": false,
+   "pncp": {
+    "assinatura": "2026-04-27",
+    "vigenciaInicio": "2026-04-27",
+    "vigenciaFim": "2030-10-25",
+    "controle": "18338178000102-2-000099/2026",
+    "categoria": "Serviços de Engenharia"
+   },
+   "licitacao": null,
    "bairro": "Santa Luzia",
    "abrangencia": "unico"
   },
@@ -161,6 +171,8 @@
     "diferenca": 16.4
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": "Industrial",
    "abrangencia": "unico"
   },
@@ -287,6 +299,14 @@
     "diferenca": 23.3
    },
    "abaixoDoRitmo": false,
+   "pncp": {
+    "assinatura": "2025-05-15",
+    "vigenciaInicio": "2025-05-15",
+    "vigenciaFim": "2026-08-15",
+    "controle": "18338178000102-2-000250/2025",
+    "categoria": "Serviços"
+   },
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -354,6 +374,14 @@
    "prazoProrrogado": false,
    "ritmo": null,
    "abaixoDoRitmo": false,
+   "pncp": {
+    "assinatura": "2026-03-19",
+    "vigenciaInicio": "2026-03-19",
+    "vigenciaFim": "2027-03-19",
+    "controle": "18338178000102-2-000027/2026",
+    "categoria": "Serviços"
+   },
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "varios"
   },
@@ -428,6 +456,8 @@
    "prazoProrrogado": false,
    "ritmo": null,
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": "Centro",
    "abrangencia": "unico"
   },
@@ -470,6 +500,8 @@
     "diferenca": 41.4
    },
    "abaixoDoRitmo": true,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -554,6 +586,8 @@
     "diferenca": 29.4
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": "Vila Ideal",
    "abrangencia": "unico"
   },
@@ -638,6 +672,8 @@
     "diferenca": 41.3
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -694,6 +730,8 @@
     "diferenca": 10.8
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -764,6 +802,14 @@
     "diferenca": 25.2
    },
    "abaixoDoRitmo": false,
+   "pncp": {
+    "assinatura": "2025-12-23",
+    "vigenciaInicio": "2025-12-23",
+    "vigenciaFim": "2027-03-31",
+    "controle": "18338178000102-2-000608/2025",
+    "categoria": "Serviços de Engenharia"
+   },
+   "licitacao": null,
    "bairro": "Santa Cecília",
    "abrangencia": "unico"
   },
@@ -806,6 +852,8 @@
     "diferenca": 26.6
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -855,6 +903,8 @@
     "diferenca": 10.9
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": "Centro",
    "abrangencia": "unico"
   },
@@ -904,6 +954,8 @@
     "diferenca": 10.9
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": "Centro",
    "abrangencia": "unico"
   },
@@ -946,6 +998,8 @@
     "diferenca": -22.0
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1065,6 +1119,12 @@
     "diferenca": 2.1
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": {
+    "procedimento": "DISPENSA DE LICITAÇÃO N.º 115/2024",
+    "unidade": "SO",
+    "vigencia": "06 meses"
+   },
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1121,6 +1181,14 @@
     "diferenca": 32.1
    },
    "abaixoDoRitmo": false,
+   "pncp": {
+    "assinatura": "2026-04-17",
+    "vigenciaInicio": "2026-04-17",
+    "vigenciaFim": "2027-02-17",
+    "controle": "18338178000102-2-000655/2025",
+    "categoria": "Serviços"
+   },
+   "licitacao": null,
    "bairro": "Dom Bosco",
    "abrangencia": "unico"
   },
@@ -1153,6 +1221,14 @@
    "prazoProrrogado": false,
    "ritmo": null,
    "abaixoDoRitmo": false,
+   "pncp": {
+    "assinatura": "2026-07-29",
+    "vigenciaInicio": "2026-07-29",
+    "vigenciaFim": "2027-09-29",
+    "controle": "18338178000102-2-000137/2026",
+    "categoria": "Serviços de Engenharia"
+   },
+   "licitacao": null,
    "bairro": "Cidade do Sol",
    "abrangencia": "unico"
   },
@@ -1209,6 +1285,14 @@
     "diferenca": 3.8
    },
    "abaixoDoRitmo": false,
+   "pncp": {
+    "assinatura": "2026-04-01",
+    "vigenciaInicio": "2026-04-01",
+    "vigenciaFim": "2027-01-01",
+    "controle": "18338178000102-2-000039/2026",
+    "categoria": "Serviços de Engenharia"
+   },
+   "licitacao": null,
    "bairro": "Santa Cruz",
    "abrangencia": "unico"
   },
@@ -1314,6 +1398,8 @@
     "diferenca": -9.6
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1363,6 +1449,14 @@
     "diferenca": 3.4
    },
    "abaixoDoRitmo": false,
+   "pncp": {
+    "assinatura": "2026-05-14",
+    "vigenciaInicio": "2026-05-15",
+    "vigenciaFim": "2027-05-15",
+    "controle": "18338178000102-2-000093/2026",
+    "categoria": "Serviços de Engenharia"
+   },
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1405,6 +1499,14 @@
     "diferenca": 1.2
    },
    "abaixoDoRitmo": false,
+   "pncp": {
+    "assinatura": "2026-05-27",
+    "vigenciaInicio": "2026-06-02",
+    "vigenciaFim": "2027-07-02",
+    "controle": "18338178000102-2-000116/2026",
+    "categoria": "Obras"
+   },
+   "licitacao": null,
    "bairro": "Marumbi",
    "abrangencia": "unico"
   },
@@ -1461,6 +1563,8 @@
     "diferenca": 11.3
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": "Parque Independência",
    "abrangencia": "unico"
   },
@@ -1552,6 +1656,8 @@
     "diferenca": -17.3
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1594,6 +1700,8 @@
     "diferenca": 42.9
    },
    "abaixoDoRitmo": true,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1671,6 +1779,8 @@
     "diferenca": -11.6
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1818,6 +1928,12 @@
     "diferenca": -76.6
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": {
+    "procedimento": null,
+    "unidade": "SS",
+    "vigencia": "10 meses"
+   },
    "bairro": null,
    "abrangencia": "varios"
   },
@@ -1871,6 +1987,8 @@
    "prazoProrrogado": false,
    "ritmo": null,
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": "Grama",
    "abrangencia": "unico"
   },
@@ -1927,6 +2045,8 @@
     "diferenca": 31.6
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": "Linhares",
    "abrangencia": "unico"
   },
@@ -1983,6 +2103,8 @@
     "diferenca": 31.6
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2067,6 +2189,14 @@
     "diferenca": -7.9
    },
    "abaixoDoRitmo": false,
+   "pncp": {
+    "assinatura": "2025-08-27",
+    "vigenciaInicio": "2025-08-27",
+    "vigenciaFim": "2026-08-27",
+    "controle": "18338178000102-2-000540/2025",
+    "categoria": "Serviços de Engenharia"
+   },
+   "licitacao": null,
    "bairro": "Ipiranga",
    "abrangencia": "unico"
   },
@@ -2200,6 +2330,12 @@
     "diferenca": -24.5
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": {
+    "procedimento": "CONCORRÊNCIA N.º 019/2024",
+    "unidade": "SO/SEDUPP",
+    "vigencia": "09 meses"
+   },
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2242,6 +2378,8 @@
     "diferenca": 56.2
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2298,6 +2436,8 @@
     "diferenca": 32.1
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": "Carlos Chagas",
    "abrangencia": "unico"
   },
@@ -2354,6 +2494,14 @@
     "diferenca": -9.0
    },
    "abaixoDoRitmo": false,
+   "pncp": {
+    "assinatura": "2026-04-13",
+    "vigenciaInicio": "2026-04-13",
+    "vigenciaFim": "2026-11-13",
+    "controle": "18338178000102-2-000041/2026",
+    "categoria": "Serviços de Engenharia"
+   },
+   "licitacao": null,
    "bairro": "Nova Era",
    "abrangencia": "unico"
   },
@@ -2494,6 +2642,12 @@
     "diferenca": -2.5
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": {
+    "procedimento": "CONCORRÊNCIA N.º 014/2024",
+    "unidade": "SO/SEDUPP",
+    "vigencia": "09 meses"
+   },
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2526,6 +2680,8 @@
    "prazoProrrogado": false,
    "ritmo": null,
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "varios"
   },
@@ -2666,6 +2822,12 @@
     "diferenca": -2.4
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": {
+    "procedimento": "CONCORRÊNCIA N.º 018/2024",
+    "unidade": "SO/SEDUPP",
+    "vigencia": "09 meses"
+   },
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2722,6 +2884,8 @@
     "diferenca": 32.1
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2778,6 +2942,8 @@
     "diferenca": -61.3
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": "Borboleta",
    "abrangencia": "unico"
   },
@@ -2883,6 +3049,14 @@
     "diferenca": -73.9
    },
    "abaixoDoRitmo": false,
+   "pncp": {
+    "assinatura": "2025-08-21",
+    "vigenciaInicio": "2025-08-21",
+    "vigenciaFim": "2025-11-21",
+    "controle": "18338178000102-2-000465/2025",
+    "categoria": "Serviços"
+   },
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2988,6 +3162,8 @@
     "diferenca": -34.8
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": "Paula Lima",
    "abrangencia": "unico"
   },
@@ -3093,6 +3269,14 @@
     "diferenca": -65.8
    },
    "abaixoDoRitmo": false,
+   "pncp": {
+    "assinatura": "2025-08-21",
+    "vigenciaInicio": "2025-08-21",
+    "vigenciaFim": "2025-11-21",
+    "controle": "18338178000102-2-000461/2025",
+    "categoria": "Serviços"
+   },
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   }
@@ -3127,6 +3311,8 @@
    "prazoProrrogado": false,
    "ritmo": null,
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -3190,6 +3376,12 @@
     "diferenca": 0.6
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": {
+    "procedimento": null,
+    "unidade": "SO",
+    "vigencia": "07 meses"
+   },
    "bairro": "Jardim do Sol",
    "abrangencia": "unico"
   },
@@ -3246,6 +3438,8 @@
     "diferenca": 2.6
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -3309,6 +3503,8 @@
     "diferenca": 0.0
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -3386,6 +3582,8 @@
     "diferenca": 27.1
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": "Manoel Honório",
    "abrangencia": "unico"
   },
@@ -3421,6 +3619,8 @@
     "diferenca": 69.0
    },
    "abaixoDoRitmo": true,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -3484,6 +3684,8 @@
     "diferenca": 1.5
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "varios"
   },
@@ -3617,6 +3819,8 @@
     "diferenca": 20.2
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -3680,6 +3884,12 @@
     "diferenca": 0.9
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": {
+    "procedimento": "TOMADA DE PREÇOS N.º 024/2023",
+    "unidade": "SO/SS",
+    "vigencia": "15 meses"
+   },
    "bairro": "Linhares",
    "abrangencia": "unico"
   },
@@ -3743,6 +3953,12 @@
     "diferenca": 0.0
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": {
+    "procedimento": "TOMADA DE PREÇOS N.º 025/2023",
+    "unidade": "SO/SS",
+    "vigencia": "12 meses"
+   },
    "bairro": "São Pedro",
    "abrangencia": "unico"
   },
@@ -3806,6 +4022,12 @@
     "diferenca": 26.1
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": {
+    "procedimento": "TOMADA DE PREÇOS N.º 023/2023",
+    "unidade": "SO/SS",
+    "vigencia": "12 meses"
+   },
    "bairro": "Milho Branco",
    "abrangencia": "unico"
   },
@@ -3855,6 +4077,12 @@
     "diferenca": 0.0
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": {
+    "procedimento": "TOMADA DE PREÇOS N.º 021/023",
+    "unidade": "SO",
+    "vigencia": "08 meses"
+   },
    "bairro": "Mariano Procópio",
    "abrangencia": "unico"
   },
@@ -3918,6 +4146,12 @@
     "diferenca": 16.0
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": {
+    "procedimento": "TOMADA DE PREÇOS N.º 020/2023",
+    "unidade": "SO",
+    "vigencia": "11 meses"
+   },
    "bairro": "Mariano Procópio",
    "abrangencia": "unico"
   },
@@ -3974,6 +4208,12 @@
     "diferenca": 15.2
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": {
+    "procedimento": "DISPENSA N.º 094/2024",
+    "unidade": "SO",
+    "vigencia": "09 meses"
+   },
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -4072,6 +4312,12 @@
     "diferenca": 100.0
    },
    "abaixoDoRitmo": true,
+   "pncp": null,
+   "licitacao": {
+    "procedimento": "CONCORRÊNCIA N.º 017/2024",
+    "unidade": "SO",
+    "vigencia": "09 meses"
+   },
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -4170,6 +4416,12 @@
     "diferenca": 100.0
    },
    "abaixoDoRitmo": true,
+   "pncp": null,
+   "licitacao": {
+    "procedimento": "CONCORRÊNCIA N.º 013/2024",
+    "unidade": "SO/SEDUPP",
+    "vigencia": "09 meses"
+   },
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -4303,6 +4555,12 @@
     "diferenca": 29.3
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": {
+    "procedimento": "CONCORRÊNCIA N.º 015/2024",
+    "unidade": "SO/SEDUPP",
+    "vigencia": "09 meses"
+   },
    "bairro": "Linhares",
    "abrangencia": "unico"
   },
@@ -4387,6 +4645,12 @@
     "diferenca": 2.5
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": {
+    "procedimento": "CONCORRÊNCIA N.º 012/2024",
+    "unidade": "SO",
+    "vigencia": "09 meses"
+   },
    "bairro": "Grajaú",
    "abrangencia": "unico"
   },
@@ -4464,6 +4728,12 @@
     "diferenca": 84.8
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": {
+    "procedimento": "CONCORRÊNCIA N.º 022/2024",
+    "unidade": "SO/SE",
+    "vigencia": "07 meses"
+   },
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -4576,6 +4846,12 @@
     "diferenca": 0.0
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": {
+    "procedimento": "CONCORRÊNCIA N.º 020/2024",
+    "unidade": "SO/SEL",
+    "vigencia": "08 meses"
+   },
    "bairro": "Cerâmica",
    "abrangencia": "unico"
   },
@@ -4674,6 +4950,8 @@
     "diferenca": 100.0
    },
    "abaixoDoRitmo": true,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -4786,6 +5064,8 @@
     "diferenca": 17.9
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": "Amazônia",
    "abrangencia": "unico"
   },
@@ -4870,6 +5150,14 @@
     "diferenca": 63.5
    },
    "abaixoDoRitmo": true,
+   "pncp": {
+    "assinatura": "2025-05-14",
+    "vigenciaInicio": "2025-05-14",
+    "vigenciaFim": "2026-08-17",
+    "controle": "18338178000102-2-000347/2025",
+    "categoria": "Serviços"
+   },
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -4947,6 +5235,8 @@
     "diferenca": 0.0
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -5052,6 +5342,14 @@
     "diferenca": 0.0
    },
    "abaixoDoRitmo": false,
+   "pncp": {
+    "assinatura": "2025-06-09",
+    "vigenciaInicio": "2025-06-09",
+    "vigenciaFim": "2026-06-09",
+    "controle": "18338178000102-2-000344/2025",
+    "categoria": "Serviços de Engenharia"
+   },
+   "licitacao": null,
    "bairro": "Carlos Chagas",
    "abrangencia": "unico"
   },
@@ -5150,6 +5448,8 @@
     "diferenca": 0.0
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": "Cidade do Sol",
    "abrangencia": "unico"
   },
@@ -5192,6 +5492,8 @@
     "diferenca": 27.4
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": "São Pedro",
    "abrangencia": "unico"
   },
@@ -5231,6 +5533,8 @@
    "prazoProrrogado": false,
    "ritmo": null,
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -5280,6 +5584,8 @@
     "diferenca": 1.0
    },
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -5312,6 +5618,8 @@
    "prazoProrrogado": false,
    "ritmo": null,
    "abaixoDoRitmo": false,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -5347,6 +5655,8 @@
     "diferenca": 70.9
    },
    "abaixoDoRitmo": true,
+   "pncp": null,
+   "licitacao": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   }
