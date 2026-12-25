@@ -35,8 +35,9 @@
   "atrasadas": 0,
   "bairrosIdentificados": 19,
   "abaixoDoRitmo": 2,
-  "comPncp": 13,
+  "comPncp": 16,
   "comLicitacao": 5,
+  "comPagamentos": 14,
   "prazosProrrogados": 12
  },
  "obras": [
@@ -102,6 +103,15 @@
     "categoria": "Serviços de Engenharia"
    },
    "licitacao": null,
+   "pagamentos": {
+    "totalPago": 0.0,
+    "totalEmpenhado": 13225511.41,
+    "ultimoPagamentoMes": null,
+    "mesesSemPagamento": null,
+    "nuncaPagou": true,
+    "pagouAposMedicao": false,
+    "refDespesas": "2026-12"
+   },
    "bairro": "Santa Luzia",
    "abrangencia": "unico"
   },
@@ -174,6 +184,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": "Industrial",
    "abrangencia": "unico"
   },
@@ -309,6 +320,15 @@
     "categoria": "Serviços"
    },
    "licitacao": null,
+   "pagamentos": {
+    "totalPago": 29792874.68,
+    "totalEmpenhado": 29792874.68,
+    "ultimoPagamentoMes": "2026-08",
+    "mesesSemPagamento": 4,
+    "nuncaPagou": false,
+    "pagouAposMedicao": true,
+    "refDespesas": "2026-12"
+   },
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -385,6 +405,7 @@
     "categoria": "Serviços"
    },
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "varios"
   },
@@ -459,8 +480,24 @@
    "prazoProrrogado": false,
    "ritmo": null,
    "abaixoDoRitmo": false,
-   "pncp": null,
+   "pncp": {
+    "assinatura": "2026-01-05",
+    "vigenciaInicio": "2026-01-06",
+    "vigenciaFim": "2027-07-06",
+    "controle": "18338178000102-2-000106/2026",
+    "url": "https://pncp.gov.br/app/contratos/18338178000102/2026/106",
+    "categoria": "Serviços de Engenharia"
+   },
    "licitacao": null,
+   "pagamentos": {
+    "totalPago": 0.0,
+    "totalEmpenhado": 9500000.0,
+    "ultimoPagamentoMes": null,
+    "mesesSemPagamento": null,
+    "nuncaPagou": true,
+    "pagouAposMedicao": false,
+    "refDespesas": "2026-12"
+   },
    "bairro": "Centro",
    "abrangencia": "unico"
   },
@@ -505,6 +542,7 @@
    "abaixoDoRitmo": true,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -591,6 +629,15 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": {
+    "totalPago": 0.0,
+    "totalEmpenhado": 9209395.31,
+    "ultimoPagamentoMes": null,
+    "mesesSemPagamento": null,
+    "nuncaPagou": true,
+    "pagouAposMedicao": false,
+    "refDespesas": "2026-12"
+   },
    "bairro": "Vila Ideal",
    "abrangencia": "unico"
   },
@@ -677,6 +724,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -735,6 +783,15 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": {
+    "totalPago": 1011255.66,
+    "totalEmpenhado": 1581607.12,
+    "ultimoPagamentoMes": "2026-12",
+    "mesesSemPagamento": 0,
+    "nuncaPagou": false,
+    "pagouAposMedicao": true,
+    "refDespesas": "2026-12"
+   },
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -814,6 +871,7 @@
     "categoria": "Serviços de Engenharia"
    },
    "licitacao": null,
+   "pagamentos": null,
    "bairro": "Santa Cecília",
    "abrangencia": "unico"
   },
@@ -858,6 +916,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -909,6 +968,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": "Centro",
    "abrangencia": "unico"
   },
@@ -960,6 +1020,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": "Centro",
    "abrangencia": "unico"
   },
@@ -1004,6 +1065,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1129,6 +1191,7 @@
     "unidade": "SO",
     "vigencia": "06 meses"
    },
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1194,6 +1257,7 @@
     "categoria": "Serviços"
    },
    "licitacao": null,
+   "pagamentos": null,
    "bairro": "Dom Bosco",
    "abrangencia": "unico"
   },
@@ -1235,6 +1299,7 @@
     "categoria": "Serviços de Engenharia"
    },
    "licitacao": null,
+   "pagamentos": null,
    "bairro": "Cidade do Sol",
    "abrangencia": "unico"
   },
@@ -1300,6 +1365,7 @@
     "categoria": "Serviços de Engenharia"
    },
    "licitacao": null,
+   "pagamentos": null,
    "bairro": "Santa Cruz",
    "abrangencia": "unico"
   },
@@ -1407,6 +1473,15 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": {
+    "totalPago": 3393708.11,
+    "totalEmpenhado": 3764385.99,
+    "ultimoPagamentoMes": "2026-09",
+    "mesesSemPagamento": 3,
+    "nuncaPagou": false,
+    "pagouAposMedicao": true,
+    "refDespesas": "2026-12"
+   },
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1465,6 +1540,7 @@
     "categoria": "Serviços de Engenharia"
    },
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1516,6 +1592,15 @@
     "categoria": "Obras"
    },
    "licitacao": null,
+   "pagamentos": {
+    "totalPago": 0.0,
+    "totalEmpenhado": 1500000.0,
+    "ultimoPagamentoMes": null,
+    "mesesSemPagamento": null,
+    "nuncaPagou": true,
+    "pagouAposMedicao": false,
+    "refDespesas": "2026-12"
+   },
    "bairro": "Marumbi",
    "abrangencia": "unico"
   },
@@ -1572,8 +1657,16 @@
     "diferenca": 11.3
    },
    "abaixoDoRitmo": false,
-   "pncp": null,
+   "pncp": {
+    "assinatura": "2026-04-13",
+    "vigenciaInicio": "2026-04-13",
+    "vigenciaFim": "2028-01-13",
+    "controle": "18338178000102-2-000042/2026",
+    "url": "https://pncp.gov.br/app/contratos/18338178000102/2026/42",
+    "categoria": "Serviços de Engenharia"
+   },
    "licitacao": null,
+   "pagamentos": null,
    "bairro": "Parque Independência",
    "abrangencia": "unico"
   },
@@ -1667,6 +1760,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1711,6 +1805,15 @@
    "abaixoDoRitmo": true,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": {
+    "totalPago": 157775.24,
+    "totalEmpenhado": 1019366.35,
+    "ultimoPagamentoMes": "2026-07",
+    "mesesSemPagamento": 5,
+    "nuncaPagou": false,
+    "pagouAposMedicao": false,
+    "refDespesas": "2026-12"
+   },
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1790,6 +1893,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -1943,6 +2047,7 @@
     "unidade": "SS",
     "vigencia": "10 meses"
    },
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "varios"
   },
@@ -1998,6 +2103,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": "Grama",
    "abrangencia": "unico"
   },
@@ -2056,6 +2162,15 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": {
+    "totalPago": 0.0,
+    "totalEmpenhado": 997420.93,
+    "ultimoPagamentoMes": null,
+    "mesesSemPagamento": null,
+    "nuncaPagou": true,
+    "pagouAposMedicao": false,
+    "refDespesas": "2026-12"
+   },
    "bairro": "Linhares",
    "abrangencia": "unico"
   },
@@ -2114,6 +2229,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2207,6 +2323,15 @@
     "categoria": "Serviços de Engenharia"
    },
    "licitacao": null,
+   "pagamentos": {
+    "totalPago": 844714.48,
+    "totalEmpenhado": 853301.96,
+    "ultimoPagamentoMes": "2026-09",
+    "mesesSemPagamento": 3,
+    "nuncaPagou": false,
+    "pagouAposMedicao": true,
+    "refDespesas": "2026-12"
+   },
    "bairro": "Ipiranga",
    "abrangencia": "unico"
   },
@@ -2346,6 +2471,7 @@
     "unidade": "SO/SEDUPP",
     "vigencia": "09 meses"
    },
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2390,6 +2516,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2446,8 +2573,16 @@
     "diferenca": 32.1
    },
    "abaixoDoRitmo": false,
-   "pncp": null,
+   "pncp": {
+    "assinatura": "2026-04-17",
+    "vigenciaInicio": "2026-04-17",
+    "vigenciaFim": "2027-02-17",
+    "controle": "18338178000102-2-000054/2026",
+    "url": "https://pncp.gov.br/app/contratos/18338178000102/2026/54",
+    "categoria": "Serviços de Engenharia"
+   },
    "licitacao": null,
+   "pagamentos": null,
    "bairro": "Carlos Chagas",
    "abrangencia": "unico"
   },
@@ -2513,6 +2648,7 @@
     "categoria": "Serviços de Engenharia"
    },
    "licitacao": null,
+   "pagamentos": null,
    "bairro": "Nova Era",
    "abrangencia": "unico"
   },
@@ -2659,6 +2795,7 @@
     "unidade": "SO/SEDUPP",
     "vigencia": "09 meses"
    },
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2693,6 +2830,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "varios"
   },
@@ -2839,6 +2977,7 @@
     "unidade": "SO/SEDUPP",
     "vigencia": "09 meses"
    },
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2897,6 +3036,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -2955,6 +3095,15 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": {
+    "totalPago": 168816.83,
+    "totalEmpenhado": 230716.11,
+    "ultimoPagamentoMes": "2026-12",
+    "mesesSemPagamento": 0,
+    "nuncaPagou": false,
+    "pagouAposMedicao": true,
+    "refDespesas": "2026-12"
+   },
    "bairro": "Borboleta",
    "abrangencia": "unico"
   },
@@ -3069,6 +3218,15 @@
     "categoria": "Serviços"
    },
    "licitacao": null,
+   "pagamentos": {
+    "totalPago": 217642.42,
+    "totalEmpenhado": 219595.02,
+    "ultimoPagamentoMes": "2026-11",
+    "mesesSemPagamento": 1,
+    "nuncaPagou": false,
+    "pagouAposMedicao": true,
+    "refDespesas": "2026-12"
+   },
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -3176,6 +3334,15 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": {
+    "totalPago": 198069.18,
+    "totalEmpenhado": 198902.48,
+    "ultimoPagamentoMes": "2026-11",
+    "mesesSemPagamento": 1,
+    "nuncaPagou": false,
+    "pagouAposMedicao": true,
+    "refDespesas": "2026-12"
+   },
    "bairro": "Paula Lima",
    "abrangencia": "unico"
   },
@@ -3290,6 +3457,15 @@
     "categoria": "Serviços"
    },
    "licitacao": null,
+   "pagamentos": {
+    "totalPago": 185274.25,
+    "totalEmpenhado": 193042.02,
+    "ultimoPagamentoMes": "2026-11",
+    "mesesSemPagamento": 1,
+    "nuncaPagou": false,
+    "pagouAposMedicao": true,
+    "refDespesas": "2026-12"
+   },
    "bairro": null,
    "abrangencia": "nao_identificado"
   }
@@ -3326,6 +3502,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -3395,6 +3572,7 @@
     "unidade": "SO",
     "vigencia": "07 meses"
    },
+   "pagamentos": null,
    "bairro": "Jardim do Sol",
    "abrangencia": "unico"
   },
@@ -3453,6 +3631,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -3518,6 +3697,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -3597,6 +3777,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": "Manoel Honório",
    "abrangencia": "unico"
   },
@@ -3634,6 +3815,7 @@
    "abaixoDoRitmo": true,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -3699,6 +3881,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "varios"
   },
@@ -3834,6 +4017,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -3903,6 +4087,7 @@
     "unidade": "SO/SS",
     "vigencia": "15 meses"
    },
+   "pagamentos": null,
    "bairro": "Linhares",
    "abrangencia": "unico"
   },
@@ -3972,6 +4157,7 @@
     "unidade": "SO/SS",
     "vigencia": "12 meses"
    },
+   "pagamentos": null,
    "bairro": "São Pedro",
    "abrangencia": "unico"
   },
@@ -4041,6 +4227,7 @@
     "unidade": "SO/SS",
     "vigencia": "12 meses"
    },
+   "pagamentos": null,
    "bairro": "Milho Branco",
    "abrangencia": "unico"
   },
@@ -4095,6 +4282,15 @@
     "procedimento": "TOMADA DE PREÇOS N.º 021/023",
     "unidade": "SO",
     "vigencia": "08 meses"
+   },
+   "pagamentos": {
+    "totalPago": 297728.96,
+    "totalEmpenhado": 1093378.92,
+    "ultimoPagamentoMes": "2026-10",
+    "mesesSemPagamento": 2,
+    "nuncaPagou": false,
+    "pagouAposMedicao": true,
+    "refDespesas": "2026-12"
    },
    "bairro": "Mariano Procópio",
    "abrangencia": "unico"
@@ -4165,6 +4361,15 @@
     "unidade": "SO",
     "vigencia": "11 meses"
    },
+   "pagamentos": {
+    "totalPago": 343134.57,
+    "totalEmpenhado": 865179.92,
+    "ultimoPagamentoMes": "2025-09",
+    "mesesSemPagamento": 15,
+    "nuncaPagou": false,
+    "pagouAposMedicao": false,
+    "refDespesas": "2026-12"
+   },
    "bairro": "Mariano Procópio",
    "abrangencia": "unico"
   },
@@ -4227,6 +4432,7 @@
     "unidade": "SO",
     "vigencia": "09 meses"
    },
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -4331,6 +4537,7 @@
     "unidade": "SO",
     "vigencia": "09 meses"
    },
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -4435,6 +4642,7 @@
     "unidade": "SO/SEDUPP",
     "vigencia": "09 meses"
    },
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -4574,6 +4782,7 @@
     "unidade": "SO/SEDUPP",
     "vigencia": "09 meses"
    },
+   "pagamentos": null,
    "bairro": "Linhares",
    "abrangencia": "unico"
   },
@@ -4664,6 +4873,15 @@
     "unidade": "SO",
     "vigencia": "09 meses"
    },
+   "pagamentos": {
+    "totalPago": 2373374.2,
+    "totalEmpenhado": 2497590.11,
+    "ultimoPagamentoMes": "2025-12",
+    "mesesSemPagamento": 12,
+    "nuncaPagou": false,
+    "pagouAposMedicao": false,
+    "refDespesas": "2026-12"
+   },
    "bairro": "Grajaú",
    "abrangencia": "unico"
   },
@@ -4747,6 +4965,7 @@
     "unidade": "SO/SE",
     "vigencia": "07 meses"
    },
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -4865,6 +5084,7 @@
     "unidade": "SO/SEL",
     "vigencia": "08 meses"
    },
+   "pagamentos": null,
    "bairro": "Cerâmica",
    "abrangencia": "unico"
   },
@@ -4965,6 +5185,7 @@
    "abaixoDoRitmo": true,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -5079,6 +5300,15 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": {
+    "totalPago": 986141.0,
+    "totalEmpenhado": 1274592.11,
+    "ultimoPagamentoMes": "2025-11",
+    "mesesSemPagamento": 13,
+    "nuncaPagou": false,
+    "pagouAposMedicao": false,
+    "refDespesas": "2026-12"
+   },
    "bairro": "Amazônia",
    "abrangencia": "unico"
   },
@@ -5172,6 +5402,7 @@
     "categoria": "Serviços"
    },
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -5251,6 +5482,15 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": {
+    "totalPago": 1429111.05,
+    "totalEmpenhado": 1429111.05,
+    "ultimoPagamentoMes": "2025-12",
+    "mesesSemPagamento": 12,
+    "nuncaPagou": false,
+    "pagouAposMedicao": false,
+    "refDespesas": "2026-12"
+   },
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -5365,6 +5605,7 @@
     "categoria": "Serviços de Engenharia"
    },
    "licitacao": null,
+   "pagamentos": null,
    "bairro": "Carlos Chagas",
    "abrangencia": "unico"
   },
@@ -5465,6 +5706,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": "Cidade do Sol",
    "abrangencia": "unico"
   },
@@ -5507,8 +5749,16 @@
     "diferenca": 27.4
    },
    "abaixoDoRitmo": false,
-   "pncp": null,
+   "pncp": {
+    "assinatura": "2026-04-22",
+    "vigenciaInicio": "2026-04-22",
+    "vigenciaFim": "2027-04-22",
+    "controle": "18338178000102-2-000051/2026",
+    "url": "https://pncp.gov.br/app/contratos/18338178000102/2026/51",
+    "categoria": "Serviços de Engenharia"
+   },
    "licitacao": null,
+   "pagamentos": null,
    "bairro": "São Pedro",
    "abrangencia": "unico"
   },
@@ -5550,6 +5800,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -5601,6 +5852,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -5635,6 +5887,7 @@
    "abaixoDoRitmo": false,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   },
@@ -5672,6 +5925,7 @@
    "abaixoDoRitmo": true,
    "pncp": null,
    "licitacao": null,
+   "pagamentos": null,
    "bairro": null,
    "abrangencia": "nao_identificado"
   }
